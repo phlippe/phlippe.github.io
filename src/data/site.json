@@ -1,0 +1,3639 @@
+{
+  "config": {
+    "site_url": "https://phlippe.github.io",
+    "show_patents": true,
+    "show_ellis_banner_on_home": false,
+    "show_opinions_disclaimer": false,
+    "show_older_roles_expanded": false,
+    "featured_release_group_ids": [
+      "gemini-4",
+      "nano-banana",
+      "veo"
+    ],
+    "featured_publication_ids": [
+      "beck-2025-xlstm7b",
+      "lippe-2025-thesis",
+      "lippe-2023-pderefiner",
+      "lippe-2023-biscuit",
+      "lippe-2022-citris"
+    ],
+    "featured_talk_ids": [
+      "fomo-2027",
+      "superhuman-nano-banana-2025",
+      "causal-representation-learning-across-multiple-environments",
+      "training-llms-at-scale"
+    ],
+    "home_news_count": 5,
+    "home_honors_count": 2,
+    "counts_as_of": "Dec 2026",
+    "cv_last_updated": "Sep 2025",
+    "cv_pdf": "/media/Resume_Lippe.pdf"
+  },
+  "profile": {
+    "name": "Phillip Lippe",
+    "title": "Staff Research Scientist",
+    "affiliation": "Google DeepMind",
+    "affiliation_url": "https://deepmind.google/",
+    "location": "Mountain View, CA",
+    "email": "phillip.lippe@gmail.com",
+    "avatar": "avatar.webp",
+    "tagline": "Staff Research Scientist at Google DeepMind working on post-training, RL, coding agents, and multimodality in the core Gemini team.",
+    "bio_html": "<p>I&rsquo;m a Staff Research Scientist at Google DeepMind, working on post-training, RL, coding agents, and multimodality in the core Gemini team. I&rsquo;ve been a core contributor to several releases including <a href=\"{{REL:models}}#rel-gemini-4\">Gemini 4</a>, <a href=\"{{REL:models}}#rel-gemini-3\">Gemini 3</a>, the Nano Banana model series (<a href=\"{{REL:models}}#rel-nano-banana\">NB</a>, <a href=\"{{REL:models}}#rel-nano-banana-pro\">NB-Pro</a>, <a href=\"{{REL:models}}#rel-nano-banana-2\">NB-2</a>), and <a href=\"{{REL:models}}#rel-veo\">Veo</a>.</p><p>Before joining Google DeepMind, I was an ELLIS PhD student in the <a href=\"https://ivi.fnwi.uva.nl/quva/\" target=\"_blank\" rel=\"noopener\">QUVA lab</a> at the University of Amsterdam, supervised by <a href=\"https://www.egavves.com/\" target=\"_blank\" rel=\"noopener\">Efstratios Gavves</a>, <a href=\"https://tacocohen.wordpress.com/\" target=\"_blank\" rel=\"noopener\">Taco Cohen</a>, <a href=\"https://saramagliacane.github.io/\" target=\"_blank\" rel=\"noopener\">Sara Magliacane</a>, and <a href=\"https://yukimasano.github.io/\" target=\"_blank\" rel=\"noopener\">Yuki Asano</a> (PhD <em>cum laude</em>, Feb 2025; <a href=\"https://ellis.eu/news/the-ellis-phd-award-2026-recognizes-three-outstanding-dissertations-from-haifa-amsterdam-tuebingen\" target=\"_blank\" rel=\"noopener\">2026 ELLIS PhD Award</a>). I also briefly joined <a href=\"https://www.nx-ai.com/\" target=\"_blank\" rel=\"noopener\">NXAI</a> to work on LLM pretraining for xLSTM, and previously interned at Google DeepMind and Microsoft Research.</p>",
+    "focus_tags": [
+      "Post-Training & RL",
+      "Coding Agents",
+      "Multimodality",
+      "Causality & Reasoning"
+    ],
+    "links_primary": [
+      {
+        "id": "github",
+        "label": "GitHub",
+        "icon": "github",
+        "url": "https://github.com/phlippe"
+      },
+      {
+        "id": "x",
+        "label": "X",
+        "icon": "x",
+        "url": "https://x.com/phillip_lippe"
+      },
+      {
+        "id": "scholar",
+        "label": "Google Scholar",
+        "icon": "scholar",
+        "url": "https://scholar.google.com/citations?user=69hFZp4AAAAJ&hl=en"
+      },
+      {
+        "id": "linkedin",
+        "label": "LinkedIn",
+        "icon": "linkedin",
+        "url": "https://www.linkedin.com/in/phillip-lippe"
+      },
+      {
+        "id": "email",
+        "label": "Email",
+        "icon": "mail",
+        "url": "mailto:phillip.lippe@gmail.com"
+      }
+    ],
+    "links_footer": [
+      {
+        "label": "News",
+        "url": "{{REL:news}}",
+        "external": false
+      },
+      {
+        "label": "ORCID",
+        "url": "https://orcid.org/0000-0002-3639-6938",
+        "external": true
+      },
+      {
+        "label": "DBLP",
+        "url": "https://dblp.org/pid/231/8983.html",
+        "external": true
+      },
+      {
+        "label": "OpenReview",
+        "url": "https://openreview.net/profile?id=~Phillip_Lippe1",
+        "external": true
+      }
+    ]
+  },
+  "model_releases": [
+    {
+      "id": "gemini-4",
+      "group_id": "gemini-4",
+      "name": "Gemini 4",
+      "short_label": "Gemini 4",
+      "subtitle": "Core Gemini model family",
+      "date": "2026",
+      "sort_date": "2026-06",
+      "role": "Core contributor",
+      "org": "Google DeepMind",
+      "category": "gemini",
+      "categories": ["gemini"],
+      "badge": "",
+      "summary": "Core contributor to Gemini 4 on the core Gemini team.",
+      "image": "rel_gemini_4.webp",
+      "links": [
+        {
+          "label": "Google DeepMind Gemini",
+          "url": "https://deepmind.google/models/gemini/",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "gemini-3",
+      "group_id": "gemini-3",
+      "name": "Gemini 3",
+      "short_label": "Gemini 3",
+      "subtitle": "Core Gemini model family",
+      "date": "Nov 2025",
+      "sort_date": "2025-11",
+      "role": "Core contributor",
+      "org": "Google DeepMind",
+      "category": "gemini",
+      "categories": ["gemini"],
+      "badge": "",
+      "summary": "Core contributor to Gemini 3, released in November 2025.",
+      "image": "rel_gemini_3.webp",
+      "links": [
+        {
+          "label": "Announcement",
+          "url": "https://blog.google/products-and-platforms/products/gemini/gemini-3/",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "gemini-2-5",
+      "group_id": "gemini-2-5",
+      "name": "Gemini 2.5",
+      "short_label": "Gemini 2.5",
+      "subtitle": "Gemini 2.5 Pro & Flash",
+      "date": "Jul 2025",
+      "sort_date": "2025-07",
+      "role": "Contributor",
+      "org": "Google DeepMind",
+      "category": "gemini",
+      "categories": ["gemini"],
+      "badge": "",
+      "summary": "Contributor to Gemini 2.5 and its technical report.",
+      "image": "rel_gemini_2_5.webp",
+      "links": [
+        {
+          "label": "Technical Report",
+          "url": "https://arxiv.org/abs/2507.06261",
+          "primary": true
+        },
+        {
+          "label": "Announcement",
+          "url": "https://blog.google/technology/google-deepmind/gemini-model-thinking-updates-march-2025/",
+          "primary": false
+        }
+      ]
+    },
+    {
+      "id": "nano-banana-2",
+      "group_id": "nano-banana",
+      "name": "Nano Banana 2",
+      "short_label": "Nano Banana 2",
+      "subtitle": "Gemini 3.1 Flash Image",
+      "date": "Feb 2026",
+      "sort_date": "2026-02",
+      "role": "Core contributor",
+      "org": "Google DeepMind",
+      "category": "nano-banana",
+    "categories": ["nano-banana", "visual"],
+      "badge": "#1 T2I & tied #1 Image Edit on Arena.ai at launch",
+      "summary": "We released Nano Banana 2 with improved world knowledge and Pro performance at Flash speed.",
+      "image": "rel_nano_banana_2.webp",
+      "links": [
+        {
+          "label": "Announcement",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/nano-banana-2/",
+          "primary": true
+        },
+        {
+          "label": "Arena.ai",
+          "url": "https://x.com/arena",
+          "primary": false
+        }
+      ]
+    },
+    {
+      "id": "nano-banana-pro",
+      "group_id": "nano-banana",
+      "name": "Nano Banana Pro",
+      "short_label": "Nano Banana Pro",
+      "subtitle": "Gemini 3 Pro Image",
+      "date": "Nov 2025",
+      "sort_date": "2025-11",
+      "role": "Core contributor",
+      "org": "Google DeepMind",
+      "category": "nano-banana",
+    "categories": ["nano-banana", "visual"],
+      "badge": "",
+      "summary": "We released Nano Banana Pro with better text rendering, consistency, and world knowledge.",
+      "image": "rel_nano_banana_pro.webp",
+      "links": [
+        {
+          "label": "Announcement",
+          "url": "https://blog.google/innovation-and-ai/products/nano-banana-pro/",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "nano-banana",
+      "group_id": "nano-banana",
+      "name": "Nano Banana",
+      "short_label": "Nano Banana",
+      "subtitle": "Gemini 2.5 Flash Image",
+      "date": "Aug 2025",
+      "sort_date": "2025-08",
+      "role": "Core contributor",
+      "org": "Google DeepMind",
+      "category": "nano-banana",
+    "categories": ["nano-banana", "visual"],
+      "badge": "#1 Image Edit & T2I on Arena.ai at launch",
+      "summary": "Gemini 2.5 Flash Image, aka Nano Banana, launched with a 171 Elo lead on LMArena.",
+      "image": "rel_nano_banana.webp",
+      "links": [
+        {
+          "label": "Announcement",
+          "url": "https://developers.googleblog.com/en/introducing-gemini-2-5-flash-image/",
+          "primary": true
+        },
+        {
+          "label": "Arena.ai",
+          "url": "https://x.com/lmarena_ai/status/1960343469370884462",
+          "primary": false
+        }
+      ]
+    },
+    {
+      "id": "veo",
+      "group_id": "veo",
+      "name": "Veo",
+      "short_label": "Veo",
+      "subtitle": "Video generation model family",
+      "date": "2025–2026",
+      "sort_date": "2025-12",
+      "role": "Core contributor",
+      "org": "Google DeepMind",
+      "category": "visual",
+      "badge": "",
+      "summary": "Core contributor to Veo, Google DeepMind's video generation model family.",
+      "image": "rel_veo.webp",
+      "links": [
+        {
+          "label": "Google DeepMind Veo",
+          "url": "https://deepmind.google/models/veo/",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "imagen-4",
+      "group_id": "imagen-4",
+      "name": "Imagen 4",
+      "short_label": "Imagen 4",
+      "subtitle": "Imagen 4 (Ultra v2)",
+      "date": "Jul 2025",
+      "sort_date": "2025-07",
+      "role": "Research effort",
+      "org": "Google DeepMind",
+      "category": "visual",
+      "badge": "",
+      "summary": "I drove a research effort that brought Imagen 4 (Ultra v2) back to the top spot on LMArena (tied #1).",
+      "image": "rel_imagen_4.webp",
+      "links": [
+        {
+          "label": "Announcement",
+          "url": "https://developers.googleblog.com/en/imagen-4-now-available-in-the-gemini-api-and-google-ai-studio/",
+          "primary": true
+        },
+        {
+          "label": "LMArena",
+          "url": "https://x.com/lmarena_ai/status/1948792230355107913",
+          "primary": false
+        }
+      ]
+    },
+    {
+      "id": "gemini-2-0-native-image",
+      "group_id": "gemini-2-0-native-image",
+      "name": "Gemini 2.0 Native Image Gen",
+      "short_label": "Gemini 2.0 Flash Image",
+      "subtitle": "Gemini 2.0 Flash",
+      "date": "Mar 2025",
+      "sort_date": "2025-03",
+      "role": "Contributor",
+      "org": "Google DeepMind",
+      "category": "visual",
+      "categories": ["gemini", "visual"],
+      "badge": "",
+      "summary": "We released Gemini 2.0 Flash native image generation.",
+      "image": "rel_gemini_2_0_image.webp",
+      "links": [
+        {
+          "label": "Announcement",
+          "url": "https://developers.googleblog.com/en/experiment-with-gemini-20-flash-native-image-generation/",
+          "primary": true
+        }
+      ]
+    }
+  ],
+  "release_groups": [
+    {
+      "id": "gemini-4",
+      "name": "Gemini 4",
+      "dates": "2026",
+      "footer_label": "Core contributor",
+      "category": "gemini",
+      "categories": ["gemini"],
+      "image": "rel_gemini_4.webp",
+      "blurb": "Core contributor to Gemini 4 on the core Gemini team.",
+      "editions": [
+        "gemini-4"
+      ]
+    },
+    {
+      "id": "nano-banana",
+      "name": "Nano Banana",
+      "dates": "2025–2026",
+      "footer_label": "NB 2 · NB Pro · NB",
+      "category": "nano-banana",
+      "categories": ["nano-banana", "visual"],
+      "image": "rel_nano_banana_2.webp",
+      "blurb": "Core contributor across Nano Banana, Nano Banana Pro, and Nano Banana 2, bringing native image generation and editing to Pro quality.",
+      "editions": [
+        "nano-banana-2",
+        "nano-banana-pro",
+        "nano-banana"
+      ]
+    },
+    {
+      "id": "veo",
+      "name": "Veo",
+      "dates": "2025–2026",
+      "footer_label": "Video generation",
+      "category": "visual",
+      "categories": ["visual"],
+      "image": "rel_veo.webp",
+      "blurb": "Core contributor to Veo, Google DeepMind's video generation model family.",
+      "editions": [
+        "veo"
+      ]
+    },
+    {
+      "id": "gemini-3",
+      "name": "Gemini 3",
+      "dates": "Nov 2025",
+      "footer_label": "Core contributor",
+      "category": "gemini",
+      "categories": ["gemini"],
+      "image": "rel_gemini_3.webp",
+      "blurb": "Core contributor to Gemini 3, released in November 2025.",
+      "editions": [
+        "gemini-3"
+      ]
+    },
+    {
+      "id": "imagen-4",
+      "name": "Imagen 4",
+      "dates": "Jul 2025",
+      "footer_label": "Image generation",
+      "category": "visual",
+      "categories": ["visual"],
+      "image": "rel_imagen_4.webp",
+      "blurb": "I drove a research effort that brought Imagen 4 (Ultra v2) back to the top spot on LMArena (tied #1).",
+      "editions": [
+        "imagen-4"
+      ]
+    },
+    {
+      "id": "gemini-2-5",
+      "name": "Gemini 2.5",
+      "dates": "Jul 2025",
+      "footer_label": "Gemini 2.5 Pro & Flash",
+      "category": "gemini",
+      "categories": ["gemini"],
+      "image": "rel_gemini_2_5.webp",
+      "blurb": "Contributor to Gemini 2.5 and its technical report.",
+      "editions": [
+        "gemini-2-5"
+      ]
+    },
+    {
+      "id": "gemini-2-0-native-image",
+      "name": "Gemini 2.0 Native Image Gen",
+      "dates": "Mar 2025",
+      "footer_label": "Gemini 2.0 Flash",
+      "category": "visual",
+      "categories": ["gemini", "visual"],
+      "image": "rel_gemini_2_0_image.webp",
+      "blurb": "We released Gemini 2.0 Flash native image generation.",
+      "editions": [
+        "gemini-2-0-native-image"
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "beck-2025-tfla",
+      "slug": "beck-2025-tfla",
+      "title": "Tiled Flash Linear Attention: More Efficient Linear RNN and xLSTM Kernels",
+      "authors": [
+        "Maximilian Beck*",
+        "Korbinian Pöppel*",
+        "Phillip Lippe",
+        "Sepp Hochreiter"
+      ],
+      "equal_contrib": true,
+      "venue": "NeurIPS 2025",
+      "year": 2025,
+      "sort_date": "2025-12",
+      "kind": "conference",
+      "topics": [
+        "LLMs & Scaling"
+      ],
+      "honors": [],
+      "selected": true,
+      "summary": "Hardware-aware tiled kernel algorithm enabling arbitrary chunk sizes and high arithmetic intensity for linear RNNs and xLSTM.",
+      "abstract": "Linear RNNs with gating recently demonstrated competitive performance compared to Transformers in language modeling. Although their linear compute scaling in sequence length offers theoretical runtime advantages over Transformers, realizing these benefits in practice requires optimized custom kernels, as Transformers rely on the highly efficient Flash Attention kernels (Dao, 2024). Leveraging the chunkwise-parallel formulation of linear RNNs, Flash Linear Attention (FLA) (Yang & Zhang, 2024) shows that linear RNN kernels are faster than Flash Attention, by parallelizing over chunks of the input sequence. However, since the chunk size of FLA is limited, many intermediate states must be materialized in GPU memory. This leads to low arithmetic intensity and causes high memory consumption and IO cost, especially for long-context pre-training. In this work, we present Tiled Flash Linear Attention (TFLA), a novel kernel algorithm for linear RNNs, that enables arbitrary large chunk sizes and high arithmetic intensity by introducing an additional level of sequence parallelization within each chunk. First, we apply TFLA to the xLSTM with matrix memory, the mLSTM (Beck et al., 2024). Second, we propose an mLSTM variant with sigmoid input gate and reduced computation for even faster kernel runtimes at equal language modeling performance. In our speed benchmarks, we show that our new mLSTM kernels based on TFLA outperform highly optimized Flash Attention, Linear Attention and Mamba kernels, setting a new state of the art for efficient long-context sequence modeling primitives.",
+      "image": "pub_beck_2025_tfla.webp",
+      "links": [
+        {
+          "label": "OpenReview",
+          "url": "https://openreview.net/forum?id=5w43H3K2wK"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2503.14376.pdf"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2503.14376"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/NX-AI/mlstm_kernels"
+        }
+      ],
+      "bibtex": "@inproceedings{beck2025tfla,\n  title     = {Tiled Flash Linear Attention: More Efficient Linear {RNN} and {xLSTM} Kernels},\n  author    = {Beck, Maximilian and P{\\\"o}ppel, Korbinian and Lippe, Phillip and Hochreiter, Sepp},\n  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},\n  year      = {2025},\n  url       = {https://arxiv.org/abs/2503.14376}\n}"
+    },
+    {
+      "id": "feng-2025-interactive",
+      "slug": "feng-2025-interactive",
+      "title": "Learning Interactive World Model for Object-Centric Reinforcement Learning",
+      "authors": [
+        "Fan Feng",
+        "Phillip Lippe",
+        "Sara Magliacane"
+      ],
+      "equal_contrib": false,
+      "venue": "NeurIPS 2025",
+      "year": 2025,
+      "sort_date": "2025-12",
+      "kind": "conference",
+      "topics": [
+        "Causal RL & Discovery",
+        "Object-Centric Learning"
+      ],
+      "honors": [],
+      "selected": false,
+      "summary": "Factored Interactive Object-Centric World Model (FIOC-WM) modeling objects and their pairwise interactions from pixels for robust RL.",
+      "abstract": "Agents that understand objects and their interactions can learn policies that are more robust and transferable. However, most object-centric RL methods factor state by individual objects while leaving interactions implicit. We introduce the Factored Interactive Object-Centric World Model (FIOC-WM), a unified framework that learns structured representations of both objects and their interactions within a world model. FIOC-WM captures environment dynamics with disentangled and modular representations of object interactions, improving sample efficiency and generalization for policy learning. Concretely, FIOC-WM first learns object-centric latents and an interaction structure directly from pixels, leveraging pre-trained vision encoders. The learned world model then decomposes tasks into composable interaction primitives, and a hierarchical policy is trained on top: a high level selects the type and order of interactions, while a low level executes them. On simulated robotic and embodied-AI benchmarks, FIOC-WM improves policy-learning sample efficiency and generalization over world-model baselines, indicating that explicit, modular interaction learning is crucial for robust control.",
+      "image": "",
+      "links": [
+        {
+          "label": "OpenReview",
+          "url": "https://openreview.net/forum?id=2511.02225"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2511.02225.pdf"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2511.02225"
+        }
+      ],
+      "bibtex": "@inproceedings{feng2025interactive,\n  title     = {Learning Interactive World Model for Object-Centric Reinforcement Learning},\n  author    = {Feng, Fan and Lippe, Phillip and Magliacane, Sara},\n  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},\n  year      = {2025},\n  url       = {https://arxiv.org/abs/2511.02225}\n}"
+    },
+    {
+      "id": "beck-2025-xlstm7b",
+      "slug": "beck-2025-xlstm7b",
+      "title": "xLSTM 7B: A Recurrent LLM for Fast and Efficient Inference",
+      "authors": [
+        "Maximilian Beck*",
+        "Korbinian Pöppel*",
+        "Phillip Lippe*",
+        "Richard Kurle",
+        "Patrick M. Blies",
+        "Günter Klambauer",
+        "Sebastian Böck",
+        "Sepp Hochreiter"
+      ],
+      "equal_contrib": true,
+      "venue": "ICML 2025",
+      "year": 2025,
+      "sort_date": "2025-07",
+      "kind": "conference",
+      "topics": [
+        "LLMs & Scaling"
+      ],
+      "honors": [],
+      "selected": true,
+      "summary": "Scales xLSTM to an open-source 7B-parameter recurrent LLM with linear compute scaling in sequence length and fast inference, alongside open weights and JAX training code.",
+      "abstract": "Recent breakthroughs in solving reasoning, math and coding problems with Large Language Models (LLMs) have been enabled by investing substantial computation budgets at inference time. Therefore, inference speed is one of the most critical properties of LLM architectures, and there is a growing need for LLMs that are efficient and fast at inference. Recently, LLMs built on the xLSTM architecture have emerged as a powerful alternative to Transformers, offering linear compute scaling with sequence length and constant memory usage, both highly desirable properties for efficient inference. However, such xLSTM-based LLMs have yet to be scaled to larger models and assessed and compared with respect to inference speed and efficiency. In this work, we introduce xLSTM 7B, a 7-billion-parameter LLM that combines xLSTM's architectural benefits with targeted optimizations for fast and efficient inference. Our experiments demonstrate that xLSTM 7B achieves performance on downstream tasks comparable to other similar-sized LLMs, while providing significantly faster inference speeds and greater efficiency compared to Llama- and Mamba-based LLMs. These results establish xLSTM 7B as the fastest and most efficient 7B LLM, offering a solution for tasks that require large amounts of test-time computation. Our work highlights xLSTM's potential as a foundational architecture for methods building on heavy use of LLM inference. Our model weights, model code and training code are open-source.",
+      "image": "pub_beck_2025_xlstm7b.webp",
+      "links": [
+        {
+          "label": "PMLR",
+          "url": "https://proceedings.mlr.press/v267/beck25a.html"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2503.13427"
+        },
+        {
+          "label": "JAX Code",
+          "url": "https://github.com/NX-AI/xlstm-jax"
+        },
+        {
+          "label": "Weights",
+          "url": "https://huggingface.co/NX-AI/xLSTM-7b"
+        },
+        {
+          "label": "PyTorch Code",
+          "url": "https://github.com/NX-AI/xlstm"
+        }
+      ],
+      "bibtex": "@inproceedings{beck2025xlstm7b,\n  title     = {{xLSTM} {7B}: A Recurrent {LLM} for Fast and Efficient Inference},\n  author    = {Beck, Maximilian and P{\\\"o}ppel, Korbinian and Lippe, Phillip and Kurle, Richard and Blies, Patrick M. and Klambauer, G{\\\"u}nter and B{\\\"o}ck, Sebastian and Hochreiter, Sepp},\n  booktitle = {Proceedings of the 42nd International Conference on Machine Learning (ICML)},\n  year      = {2025},\n  url       = {https://arxiv.org/abs/2503.13427}\n}"
+    },
+    {
+      "id": "gemini-2025-25",
+      "slug": "gemini-2025-25",
+      "title": "Gemini 2.5: Pushing the Frontier with Advanced Reasoning, Multimodality, Long Context, and Next Generation Agentic Capabilities",
+      "authors": [
+        "Gemini Team, Google (incl. Phillip Lippe)"
+      ],
+      "equal_contrib": false,
+      "venue": "Technical Report, Jul 2025",
+      "year": 2025,
+      "sort_date": "2025-07",
+      "kind": "report",
+      "topics": [
+        "LLMs & Scaling",
+        "Multimodality & Vision"
+      ],
+      "honors": [],
+      "selected": false,
+      "summary": "Technical report introducing the Gemini 2.5 Pro, Gemini 2.5 Flash, and Gemini 2.0 Flash model families.",
+      "abstract": "In this report, we introduce the Gemini 2.X model family: Gemini 2.5 Pro and Gemini 2.5 Flash, as well as our earlier Gemini 2.0 Flash and Flash-Lite models. Gemini 2.5 Pro is our most capable model yet, achieving SoTA performance on frontier coding and reasoning benchmarks. In addition to its incredible coding and reasoning skills, Gemini 2.5 Pro is a thinking model that excels at multimodal understanding and it is now able to process up to 3 hours of video content. Its unique combination of long context, multimodal and reasoning capabilities can be combined to unlock new agentic workflows. Gemini 2.5 Flash provides excellent reasoning abilities at a fraction of the compute and latency requirements and Gemini 2.0 Flash and Flash-Lite provide high performance at low latency and cost. Taken together, the Gemini 2.X model generation spans the full Pareto frontier of model capability vs cost, allowing users to explore the boundaries of what is possible with complex agentic problem solving.",
+      "image": "pub_gemini_2025_25.webp",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2507.06261.pdf"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2507.06261"
+        }
+      ],
+      "bibtex": "@article{gemini2025report,\n  title   = {Gemini 2.5: Pushing the Frontier with Advanced Reasoning, Multimodality, Long Context, and Next Generation Agentic Capabilities},\n  author  = {{Gemini Team, Google}},\n  journal = {arXiv preprint arXiv:2507.06261},\n  year    = {2025},\n  url     = {https://arxiv.org/abs/2507.06261}\n}"
+    },
+    {
+      "id": "gkountouras-2024-language",
+      "slug": "gkountouras-2024-language",
+      "title": "Language Agents Meet Causality — Bridging LLMs and Causal World Models",
+      "authors": [
+        "John Gkountouras",
+        "Matthias Lindemann",
+        "Phillip Lippe",
+        "Efstratios Gavves",
+        "Ivan Titov"
+      ],
+      "equal_contrib": false,
+      "venue": "ICLR 2025",
+      "year": 2025,
+      "sort_date": "2025-05",
+      "kind": "conference",
+      "topics": [
+        "Causal RL & Discovery",
+        "LLMs & Scaling"
+      ],
+      "honors": [],
+      "selected": false,
+      "summary": "Bridges LLMs and causal representation learning to build simulatable causal world models grounded in natural language.",
+      "abstract": "Large Language Models (LLMs) have recently shown great promise in planning and reasoning applications. These tasks demand robust systems, which arguably require a causal understanding of the environment. While LLMs can acquire and reflect common sense causal knowledge from their pretraining data, this information is often incomplete, incorrect, or inapplicable to a specific environment. In contrast, causal representation learning (CRL) focuses on identifying the underlying causal structure within a given environment. We propose a framework that integrates CRLs with LLMs to enable causally-aware reasoning and planning. This framework learns a causal world model, with causal variables linked to natural language expressions. This mapping provides LLMs with a flexible interface to process and generate descriptions of actions and states in text form. Effectively, the causal world model acts as a simulator that the LLM can query and interact with. We evaluate the framework on causal inference and planning tasks across temporal scales and environmental complexities. Our experiments demonstrate the effectiveness of the approach, with the causally-aware method outperforming LLM-based reasoners, especially for longer planning horizons.",
+      "image": "pub_gkountouras_2024_language.webp",
+      "links": [
+        {
+          "label": "OpenReview",
+          "url": "https://openreview.net/forum?id=i4P95A2e7q"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2410.19923.pdf"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2410.19923"
+        }
+      ],
+      "bibtex": "@inproceedings{gkountouras2025language,\n  title     = {Language Agents Meet Causality -- Bridging {LLMs} and Causal World Models},\n  author    = {Gkountouras, John and Lindemann, Matthias and Lippe, Phillip and Gavves, Efstratios and Titov, Ivan},\n  booktitle = {International Conference on Learning Representations (ICLR)},\n  year      = {2025},\n  url       = {https://arxiv.org/abs/2410.19923}\n}"
+    },
+    {
+      "id": "lippe-2025-thesis",
+      "slug": "lippe-2025-thesis",
+      "title": "Learning Causal Representations in Spatio-Temporal Systems",
+      "authors": [
+        "Phillip Lippe"
+      ],
+      "equal_contrib": false,
+      "venue": "PhD Thesis · University of Amsterdam, Feb 2025",
+      "year": 2025,
+      "sort_date": "2025-02",
+      "kind": "thesis",
+      "topics": [
+        "Causal RL & Discovery",
+        "Scientific ML"
+      ],
+      "honors": [
+        "cum laude",
+        "ELLIS PhD Award 2026"
+      ],
+      "selected": true,
+      "summary": "Doctoral dissertation uniting ENCO, CITRIS, iCITRIS, BISCUIT, and PDE-Refiner for causal discovery, representation learning, and neural PDEs.",
+      "abstract": "Understanding cause-and-effect relationships in complex spatio-temporal environments is central to building robust, generalizable machine learning systems. This dissertation develops theoretical identifiability results and scalable deep learning methods across three pillars: efficient neural causal discovery from interventional data (ENCO), causal representation learning from temporal sequences with known or unknown binary interventions (CITRIS, iCITRIS, BISCUIT), and accurate long-horizon modeling of continuous physical systems via iterative refinement (PDE-Refiner). Defended cum laude at the University of Amsterdam in February 2025 and awarded the 2026 ELLIS PhD Award.",
+      "image": "pub_lippe_2025_thesis.webp",
+      "links": [
+        {
+          "label": "UvA DARE",
+          "url": "https://dare.uva.nl/search?identifier=be0b7c8f-8e7e-40a7-8eee-13c3ea53ffce"
+        },
+        {
+          "label": "PDF",
+          "url": "https://pure.uva.nl/ws/files/220599249/Thesis.pdf"
+        },
+        {
+          "label": "LaTeX",
+          "url": "https://github.com/phlippe/phd_thesis_latex_public"
+        }
+      ],
+      "bibtex": "@phdthesis{lippe2025learning,\n  title  = {Learning Causal Representations in Spatio-Temporal Systems},\n  author = {Lippe, Phillip},\n  school = {University of Amsterdam},\n  year   = {2025},\n  month  = feb,\n  isbn   = {978-94-6506-866-4},\n  url    = {https://dare.uva.nl/search?identifier=be0b7c8f-8e7e-40a7-8eee-13c3ea53ffce}\n}"
+    },
+    {
+      "id": "fernandaz-2024-naraim",
+      "slug": "fernandaz-2024-naraim",
+      "title": "NARAIM: Native Aspect Ratio Autoregressive Image Models",
+      "authors": [
+        "Daniel Gallo Fernández",
+        "Robert van der Klis",
+        "Răzvan-Andrei Matișan",
+        "Janusz Partyka",
+        "Samuele Papa",
+        "Efstratios Gavves",
+        "Phillip Lippe"
+      ],
+      "equal_contrib": false,
+      "venue": "NeurIPS 2024 Workshop on Self-Supervised Learning",
+      "year": 2024,
+      "sort_date": "2024-12",
+      "kind": "workshop",
+      "topics": [
+        "Multimodality & Vision"
+      ],
+      "honors": [],
+      "selected": false,
+      "summary": "Autoregressive image pretraining preserving native image resolutions and aspect ratios without destructive cropping.",
+      "abstract": "While vision transformers are able to solve a wide variety of computer vision tasks, no pre-training method has yet demonstrated the same scaling laws as observed in language models. Autoregressive models show promising results, but are commonly trained on images that are cropped or transformed into square images, which distorts or destroys information present in the input. To overcome this limitation, we propose NARAIM, a vision model pre-trained with an autoregressive objective that uses images in their native aspect ratio. By maintaining the native aspect ratio, we preserve the original spatial context, thereby enhancing the models ability to interpret visual information. In our experiments, we show that maintaining the aspect ratio improves performance on a downstream classification task.",
+      "image": "pub_fernandaz_2024_naraim.webp",
+      "links": [
+        {
+          "label": "OpenReview",
+          "url": "https://openreview.net/forum?id=7Iuh8VWU66"
+        }
+      ],
+      "bibtex": "@inproceedings{fernandez2024naraim,\n  title     = {{NARAIM}: Native Aspect Ratio Autoregressive Image Models},\n  author    = {Fern{\\'a}ndez, Daniel Gallo and van der Klis, Robert and Mati{\\c{s}}an, R{\\u{a}}zvan-Andrei and Partyka, Janusz and Papa, Samuele and Gavves, Efstratios and Lippe, Phillip},\n  booktitle = {NeurIPS 2024 Workshop on Self-Supervised Learning: Theory and Practice},\n  year      = {2024},\n  url       = {https://openreview.net/forum?id=7Iuh8VWU66}\n}"
+    },
+    {
+      "id": "cherniavskii-2024-stream",
+      "slug": "cherniavskii-2024-stream",
+      "title": "STREAM: Embodied Reasoning through Code Generation",
+      "authors": [
+        "Daniil Cherniavskii",
+        "Phillip Lippe",
+        "Andrii Zadaianchuk",
+        "Efstratios Gavves"
+      ],
+      "equal_contrib": false,
+      "venue": "ICML 2024 Workshop on Multi-modal Foundation Models for Embodied AI",
+      "year": 2024,
+      "sort_date": "2024-07",
+      "kind": "workshop",
+      "topics": [
+        "Multimodality & Vision",
+        "LLMs & Scaling"
+      ],
+      "honors": [],
+      "selected": false,
+      "summary": "Combines vision-language models with executable code generation to ground long-horizon embodied AI reasoning.",
+      "abstract": "Embodied reasoning requires grounding high-level language instructions in perceptual observations and long-horizon environment state. We introduce STREAM, a code-generation framework that pairs vision-language models with structured program synthesis to plan, verify, and execute multi-step embodied tasks.",
+      "image": "",
+      "links": [
+        {
+          "label": "OpenReview",
+          "url": "https://openreview.net/forum?id=stream-mfm-eai-2024"
+        }
+      ],
+      "bibtex": "@inproceedings{cherniavskii2024stream,\n  title     = {{STREAM}: Embodied Reasoning through Code Generation},\n  author    = {Cherniavskii, Daniil and Lippe, Phillip and Zadaianchuk, Andrii and Gavves, Efstratios},\n  booktitle = {ICML 2024 Workshop on Multi-modal Foundation Models for Embodied AI (MFM-EAI)},\n  year      = {2024}\n}"
+    },
+    {
+      "id": "papa-2024-how",
+      "slug": "papa-2024-how",
+      "title": "How to Train Neural Field Representations: A Comprehensive Study and Benchmark",
+      "authors": [
+        "Samuele Papa",
+        "Riccardo Valperga",
+        "David M. Knigge",
+        "Miltiadis Kofinas",
+        "Phillip Lippe",
+        "Jan-Jakob Sonke",
+        "Efstratios Gavves"
+      ],
+      "equal_contrib": false,
+      "venue": "CVPR 2024",
+      "year": 2024,
+      "sort_date": "2024-06",
+      "kind": "conference",
+      "topics": [
+        "Multimodality & Vision"
+      ],
+      "honors": [],
+      "selected": false,
+      "summary": "Large-scale study and JAX benchmark (fit-a-nef) analyzing architectures, initialization, and vmap-parallel training of neural fields.",
+      "abstract": "Neural fields (NeFs) have recently emerged as a versatile method for modeling signals of various modalities, including images, shapes, and scenes. Subsequently, a number of works have explored the use of NeFs as representations for downstream tasks, e.g. classifying an image based on the parameters of a NeF that has been fit to it. However, the impact of the NeF hyperparameters on their quality as downstream representation is scarcely understood and remains largely unexplored. This is in part caused by the large amount of time required to fit datasets of neural fields. In this work, we propose a JAX-based library that leverages parallelization to enable fast optimization of large-scale NeF datasets, resulting in a significant speed-up. With this library, we perform a comprehensive study that investigates the effects of different hyperparameters – including initialization, network architecture, and optimization strategies – on fitting NeFs for downstream tasks. Our study provides valuable insights on how to train NeFs and offers guidance for optimizing their effectiveness in downstream applications. Finally, based on the proposed library and our analysis, we propose Neural Field Arena, a benchmark consisting of neural field variants of popular vision datasets, including MNIST, CIFAR, variants of ImageNet, and ShapeNetv2. Our library and the Neural Field Arena will be open-sourced to introduce standardized benchmarking and promote further research on neural fields.",
+      "image": "pub_papa_2024_how.webp",
+      "links": [
+        {
+          "label": "CVF",
+          "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Papa_How_to_Train_Neural_Field_Representations_A_Comprehensive_Study_and_Benchmark_CVPR_2024_paper.html"
+        },
+        {
+          "label": "PDF",
+          "url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Papa_How_to_Train_Neural_Field_Representations_A_Comprehensive_Study_and_Benchmark_CVPR_2024_paper.pdf"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2312.10531"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/samuelepapa/fit-a-nef"
+        },
+        {
+          "label": "Project",
+          "url": "https://fit-a-nef.github.io"
+        }
+      ],
+      "bibtex": "@inproceedings{papa2024how,\n  title     = {How to Train Neural Field Representations: A Comprehensive Study and Benchmark},\n  author    = {Papa, Samuele and Valperga, Riccardo and Knigge, David M. and Kofinas, Miltiadis and Lippe, Phillip and Sonke, Jan-Jakob and Gavves, Efstratios},\n  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},\n  pages     = {22616--22625},\n  year      = {2024},\n  url       = {https://openaccess.thecvf.com/content/CVPR2024/html/Papa_How_to_Train_Neural_Field_Representations_A_Comprehensive_Study_and_Benchmark_CVPR_2024_paper.html}\n}"
+    },
+    {
+      "id": "suk-2024-mesh",
+      "slug": "suk-2024-mesh",
+      "title": "Mesh Neural Networks for SE(3)-Equivariant Hemodynamics Estimation on the Artery Wall",
+      "authors": [
+        "Julian Suk",
+        "Pim de Haan",
+        "Phillip Lippe",
+        "Christoph Brune",
+        "Jelmer M. Wolterink"
+      ],
+      "equal_contrib": false,
+      "venue": "Computers in Biology and Medicine, Vol. 173",
+      "year": 2024,
+      "sort_date": "2024-05",
+      "kind": "journal",
+      "topics": [
+        "Scientific ML"
+      ],
+      "honors": [],
+      "selected": false,
+      "summary": "SE(3)-equivariant gauge mesh convolutions predicting 3D arterial wall shear stress orders of magnitude faster than CFD.",
+      "abstract": "Computational fluid dynamics (CFD) enables personalized hemodynamics modeling in coronary arteries but is computationally expensive for clinical deployment. We present SE(3)-equivariant mesh neural networks operating directly on 3D triangular arterial surface meshes to accurately estimate vector-valued wall shear stress while respecting geometric symmetries.",
+      "image": "",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1016/j.compbiomed.2024.108328"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2212.05023"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/sukjulian/coronary-mesh-convolution"
+        }
+      ],
+      "bibtex": "@article{suk2024mesh,\n  title   = {Mesh Neural Networks for {SE(3)}-Equivariant Hemodynamics Estimation on the Artery Wall},\n  author  = {Suk, Julian and de Haan, Pim and Lippe, Phillip and Brune, Christoph and Wolterink, Jelmer M.},\n  journal = {Computers in Biology and Medicine},\n  volume  = {173},\n  pages   = {108328},\n  year    = {2024},\n  doi     = {10.1016/j.compbiomed.2024.108328}\n}"
+    },
+    {
+      "id": "talon-2023-towards",
+      "slug": "talon-2023-towards",
+      "title": "Towards the Reusability and Compositionality of Causal Representations",
+      "authors": [
+        "Davide Talon",
+        "Phillip Lippe",
+        "Stuart James",
+        "Alessio Del Bue",
+        "Sara Magliacane"
+      ],
+      "equal_contrib": false,
+      "venue": "CLeaR 2024",
+      "year": 2024,
+      "sort_date": "2024-04",
+      "kind": "conference",
+      "topics": [
+        "Causal RL & Discovery"
+      ],
+      "honors": [
+        "Oral"
+      ],
+      "selected": false,
+      "summary": "Analyzes when learned causal representations can be reused and composed across new environments and unseen combinations.",
+      "abstract": "Causal Representation Learning (CRL) aims at identifying high-level causal factors and their relationships from high-dimensional observations, e.g., images. While most CRL works focus on learning causal representations in a single environment, in this work we instead propose a first step towards learning causal representations from temporal sequences of images that can be adapted in a new environment, or composed across multiple related environments. In particular, we introduce DECAF, a framework that detects which causal factors can be reused and which need to be adapted from previously learned causal representations. Our approach is based on the availability of intervention targets, that indicate which variables are perturbed at each time step. Experiments on three benchmark datasets show that integrating our framework with four state-of-the-art CRL approaches leads to accurate representations in a new environment with only a few samples.",
+      "image": "pub_talon_2023_towards.webp",
+      "links": [
+        {
+          "label": "PMLR",
+          "url": "https://proceedings.mlr.press/v236/talon24a.html"
+        },
+        {
+          "label": "PDF",
+          "url": "https://proceedings.mlr.press/v236/talon24a/talon24a.pdf"
+        },
+        {
+          "label": "OpenReview",
+          "url": "https://openreview.net/forum?id=fVC15fRDLT"
+        }
+      ],
+      "bibtex": "@inproceedings{talon2024towards,\n  title     = {Towards the Reusability and Compositionality of Causal Representations},\n  author    = {Talon, Davide and Lippe, Phillip and James, Stuart and Del Bue, Alessio and Magliacane, Sara},\n  booktitle = {Proceedings of the Third Conference on Causal Learning and Reasoning (CLeaR)},\n  series    = {Proceedings of Machine Learning Research},\n  volume    = {236},\n  pages     = {296--324},\n  year      = {2024},\n  publisher = {PMLR},\n  url       = {https://proceedings.mlr.press/v236/talon24a.html}\n}"
+    },
+    {
+      "id": "lippe-2023-pderefiner",
+      "slug": "lippe-2023-pderefiner",
+      "title": "PDE-Refiner: Achieving Accurate Long Rollouts with Neural PDE Solvers",
+      "authors": [
+        "Phillip Lippe",
+        "Bastiaan S. Veeling",
+        "Paris Perdikaris",
+        "Richard E. Turner",
+        "Johannes Brandstetter"
+      ],
+      "equal_contrib": false,
+      "venue": "NeurIPS 2023",
+      "year": 2023,
+      "sort_date": "2023-12",
+      "kind": "conference",
+      "topics": [
+        "Scientific ML"
+      ],
+      "honors": [
+        "Spotlight"
+      ],
+      "selected": true,
+      "summary": "Identifies loss of non-dominant spatial frequencies as a key failure mode in neural PDE rollouts and introduces a diffusion-inspired multi-step refinement process for stable, accurate long-horizon predictions and uncertainty estimation.",
+      "abstract": "Time-dependent partial differential equations (PDEs) are ubiquitous in science and engineering. Recently, mostly due to the high computational cost of traditional solution techniques, deep neural network based surrogates have gained increased interest. The practical utility of such neural PDE solvers relies on their ability to provide accurate, stable predictions over long time horizons, which is a notoriously hard problem. In this work, we present a large-scale analysis of common temporal rollout strategies, identifying the neglect of non-dominant spatial frequency information, often associated with high frequencies in PDE solutions, as the primary pitfall limiting stable, accurate rollout performance. Based on these insights, we draw inspiration from recent advances in diffusion models to introduce PDE-Refiner; a novel model class that enables more accurate modeling of all frequency components via a multi-step refinement process. We validate PDE-Refiner on challenging benchmarks of complex fluid dynamics, demonstrating stable and accurate rollouts that consistently outperform state-of-the-art models, including neural, numerical, and hybrid neural-numerical architectures. Finally, PDE-Refiner’s connection to diffusion models enables an accurate and efficient assessment of the model’s predictive uncertainty, allowing us to estimate when the surrogate becomes inaccurate.",
+      "image": "pub_lippe_2023_pderefiner.webp",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2308.05732"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2308.05732.pdf"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/pdearena/pdearena"
+        },
+        {
+          "label": "Poster",
+          "url": "/media/PDERefiner_F4LCD_Poster.pdf"
+        },
+        {
+          "label": "Slides",
+          "url": "/media/PDERefiner_Slides.pdf"
+        },
+        {
+          "label": "Video",
+          "url": "https://www.youtube.com/watch?v=N4IGE6pH7v8"
+        }
+      ],
+      "bibtex": "@inproceedings{lippe2023pderefiner,\n  title     = {{PDE-Refiner}: Achieving Accurate Long Rollouts with Neural {PDE} Solvers},\n  author    = {Lippe, Phillip and Veeling, Bastiaan S. and Perdikaris, Paris and Turner, Richard E. and Brandstetter, Johannes},\n  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},\n  year      = {2023},\n  url       = {https://openreview.net/forum?id=Qv6468llWS}\n}"
+    },
+    {
+      "id": "loewe-2023-rotating",
+      "slug": "loewe-2023-rotating",
+      "title": "Rotating Features for Object Discovery",
+      "authors": [
+        "Sindy Löwe",
+        "Phillip Lippe",
+        "Francesco Locatello",
+        "Max Welling"
+      ],
+      "equal_contrib": false,
+      "venue": "NeurIPS 2023",
+      "year": 2023,
+      "sort_date": "2023-12",
+      "kind": "conference",
+      "topics": [
+        "Object-Centric Learning",
+        "Multimodality & Vision"
+      ],
+      "honors": [
+        "Oral"
+      ],
+      "selected": true,
+      "summary": "Generalizes complex-valued neurons to higher-dimensional rotating features to bind object representations without discrete slots.",
+      "abstract": "The binding problem in human cognition, concerning how the brain represents and connects objects within a fixed network of neural connections, remains a subject of intense debate. Most machine learning efforts addressing this issue in an unsupervised setting have focused on slot-based methods, which may be limiting due to their discrete nature and difficulty to express uncertainty. Recently, the Complex AutoEncoder was proposed as an alternative that learns continuous and distributed object-centric representations. However, it is only applicable to simple toy data. In this paper, we present Rotating Features, a generalization of complex-valued features to higher dimensions, and a new evaluation procedure for extracting objects from distributed representations. Additionally, we show the applicability of our approach to pre-trained features. Together, these advancements enable us to scale distributed object-centric representations from simple toy to real-world data. We believe this work advances a new paradigm for addressing the binding problem in machine learning and has the potential to inspire further innovation in the field.",
+      "image": "pub_loewe_2023_rotating.webp",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://openreview.net/pdf?id=fg7iyNK81W"
+        },
+        {
+          "label": "OpenReview",
+          "url": "https://openreview.net/forum?id=fg7iyNK81W"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2306.00600"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/loeweX/RotatingFeatures"
+        }
+      ],
+      "bibtex": "@inproceedings{loewe2023rotating,\n  title     = {Rotating Features for Object Discovery},\n  author    = {L{\\\"o}we, Sindy and Lippe, Phillip and Locatello, Francesco and Welling, Max},\n  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},\n  year      = {2023},\n  url       = {https://openreview.net/forum?id=fg7iyNK81W}\n}"
+    },
+    {
+      "id": "nalmpantis-2023-hierarchical",
+      "slug": "nalmpantis-2023-hierarchical",
+      "title": "Hierarchical Causal Representation Learning",
+      "authors": [
+        "Angelos Nalmpantis",
+        "Phillip Lippe",
+        "Sara Magliacane"
+      ],
+      "equal_contrib": false,
+      "venue": "NeurIPS 2023 Workshop on Causal Representation Learning",
+      "year": 2023,
+      "sort_date": "2023-12",
+      "kind": "workshop",
+      "topics": [
+        "Causal RL & Discovery"
+      ],
+      "honors": [],
+      "selected": false,
+      "summary": "Extends temporal causal representation learning to hierarchical abstractions spanning multiple granularity levels.",
+      "abstract": "Learning causal representations is a crucial step toward understanding and reasoning about an agent`s actions in embodied AI and reinforcement learning. In many scenarios, an intelligent agent starts learning to interact with an environment by initially performing coarse actions with multiple simultaneous effects. During the learning process, the agent starts acquiring more fine-grained skills that can now affect only some of the factors in the environment. This setting is currently underexplored in current causal representation learning methods that typically learn a single causal representation and do not reuse or refine previously learned representations. In this paper, we introduce the problem of hierarchical causal representation learning, which leverages causal representations learned with coarse interactions and progressively refines them, as more fine-grained interactions become available. We propose HERCULES, a method that builds a hierarchical structure where at each level it gradually identifies more fine-grained causal variables by leveraging increasingly refined interventions. In experiments on two benchmarks of sequences of images with intervened causal factors, we demonstrate that HERCULES successfully recovers the causal factors of the underlying system and outperforms current state-of-the-art methods in scenarios with limited fine-grained data. At the same time, the acquired representations of HERCULES exhibit great adaptation capabilities under local transformations of the causal factors.",
+      "image": "pub_nalmpantis_2023_hierarchical.webp",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "/media/Nalmpantis_HCRL_paper.pdf"
+        }
+      ],
+      "bibtex": "@inproceedings{nalmpantis2023hierarchical,\n  title     = {Hierarchical Causal Representation Learning},\n  author    = {Nalmpantis, Angelos and Lippe, Phillip and Magliacane, Sara},\n  booktitle = {NeurIPS 2023 Workshop on Causal Representation Learning},\n  year      = {2023}\n}"
+    },
+    {
+      "id": "lippe-2023-biscuit",
+      "slug": "lippe-2023-biscuit",
+      "title": "BISCUIT: Causal Representation Learning from Binary Interactions",
+      "authors": [
+        "Phillip Lippe",
+        "Sara Magliacane",
+        "Sindy Löwe",
+        "Yuki M. Asano",
+        "Taco Cohen",
+        "Efstratios Gavves"
+      ],
+      "equal_contrib": false,
+      "venue": "UAI 2023",
+      "year": 2023,
+      "sort_date": "2023-08",
+      "kind": "conference",
+      "topics": [
+        "Causal RL & Discovery"
+      ],
+      "honors": [
+        "Spotlight"
+      ],
+      "selected": true,
+      "summary": "Simultaneously identifies causal variables and unknown binary interaction variables from videos when an agent implicitly perturbs an environment, scaling to robotic-inspired and embodied AI settings.",
+      "abstract": "Identifying the causal variables of an environment and how to intervene on them is of core value in applications such as robotics and embodied AI. While an agent can commonly interact with the environment and may implicitly perturb the behavior of some of these causal variables, often the targets it affects remain unknown. In this paper, we show that causal variables can still be identified for many common setups, e.g., additive Gaussian noise models, if the agent’s interactions with a causal variable can be described by an unknown binary variable. This happens when each causal variable has two different mechanisms, e.g., an observational and an interventional one. Using this identifiability result, we propose BISCUIT, a method for simultaneously learning causal variables and their corresponding binary interaction variables. On three robotic-inspired datasets, BISCUIT accurately identifies causal variables and can even be scaled to complex, realistic environments for embodied AI. Project website: https://phlippe.github.io/BISCUIT/",
+      "image": "pub_lippe_2023_biscuit.webp",
+      "links": [
+        {
+          "label": "PMLR",
+          "url": "https://proceedings.mlr.press/v216/lippe23a.html"
+        },
+        {
+          "label": "PDF",
+          "url": "https://proceedings.mlr.press/v216/lippe23a/lippe23a.pdf"
+        },
+        {
+          "label": "Project",
+          "url": "https://phlippe.github.io/BISCUIT/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/phlippe/BISCUIT"
+        },
+        {
+          "label": "Poster",
+          "url": "/media/BISCUIT_UAI_Poster.pdf"
+        },
+        {
+          "label": "Slides",
+          "url": "/media/BISCUIT_Slides.pdf"
+        },
+        {
+          "label": "Video",
+          "url": "https://www.youtube.com/watch?v=QGKc1R5cLjg"
+        }
+      ],
+      "bibtex": "@inproceedings{lippe2023biscuit,\n  title     = {{BISCUIT}: Causal Representation Learning from Binary Interactions},\n  author    = {Lippe, Phillip and Magliacane, Sara and L{\\\"o}we, Sindy and Asano, Yuki M. and Cohen, Taco and Gavves, Efstratios},\n  booktitle = {Proceedings of the Thirty-Ninth Conference on Uncertainty in Artificial Intelligence (UAI)},\n  series    = {Proceedings of Machine Learning Research},\n  volume    = {216},\n  pages     = {1263--1273},\n  year      = {2023},\n  publisher = {PMLR},\n  url       = {https://proceedings.mlr.press/v216/lippe23a.html}\n}"
+    },
+    {
+      "id": "lippe-2022-icitris",
+      "slug": "lippe-2022-icitris",
+      "title": "Causal Representation Learning for Instantaneous and Temporal Effects in Interactive Systems",
+      "authors": [
+        "Phillip Lippe",
+        "Sara Magliacane",
+        "Sindy Löwe",
+        "Yuki M. Asano",
+        "Taco Cohen",
+        "Efstratios Gavves"
+      ],
+      "equal_contrib": false,
+      "venue": "ICLR 2023",
+      "year": 2023,
+      "sort_date": "2023-05",
+      "kind": "conference",
+      "topics": [
+        "Causal RL & Discovery"
+      ],
+      "honors": [],
+      "selected": false,
+      "summary": "Introduces iCITRIS to identify multidimensional causal variables and their graph from temporal sequences with instantaneous effects.",
+      "abstract": "Causal representation learning is the task of identifying the underlying causal variables and their relations from high-dimensional observations, such as images. Recent work has shown that one can reconstruct the causal variables from temporal sequences of observations under the assumption that there are no instantaneous causal relations between them. In practical applications, however, our measurement or frame rate might be slower than many of the causal effects. This effectively creates ``instantaneous' effects and invalidates previous identifiability results. To address this issue, we propose iCITRIS, a causal representation learning method that allows for instantaneous effects in intervened temporal sequences when intervention targets can be observed, e.g., as actions of an agent. iCITRIS identifies the potentially multidimensional causal variables from temporal observations, while simultaneously using a differentiable causal discovery method to learn their causal graph. In experiments on three datasets of interactive systems, iCITRIS accurately identifies the causal variables and their causal graph.",
+      "image": "pub_lippe_2022_icitris.webp",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://openreview.net/pdf?id=itZ6ggvMnzS"
+        },
+        {
+          "label": "OpenReview",
+          "url": "https://openreview.net/forum?id=itZ6ggvMnzS"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2206.06169"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/phlippe/CITRIS"
+        },
+        {
+          "label": "Poster",
+          "url": "/media/iCITRIS_Poster_A0.pdf"
+        }
+      ],
+      "bibtex": "@inproceedings{lippe2023icitris,\n  title     = {Causal Representation Learning for Instantaneous and Temporal Effects in Interactive Systems},\n  author    = {Lippe, Phillip and Magliacane, Sara and L{\\\"o}we, Sindy and Asano, Yuki M. and Cohen, Taco and Gavves, Efstratios},\n  booktitle = {International Conference on Learning Representations (ICLR)},\n  year      = {2023},\n  url       = {https://openreview.net/forum?id=itZ6ggvMnzS}\n}"
+    },
+    {
+      "id": "pervez-2022-differentiable",
+      "slug": "pervez-2022-differentiable",
+      "title": "Differentiable Mathematical Programming for Object-Centric Representation Learning",
+      "authors": [
+        "Adeel Pervez",
+        "Phillip Lippe",
+        "Efstratios Gavves"
+      ],
+      "equal_contrib": false,
+      "venue": "ICLR 2023",
+      "year": 2023,
+      "sort_date": "2023-05",
+      "kind": "conference",
+      "topics": [
+        "Object-Centric Learning"
+      ],
+      "honors": [],
+      "selected": false,
+      "summary": "Formulates object-centric discovery as differentiable mathematical programming via implicit differentiation of constrained optimization.",
+      "abstract": "We propose topology-aware feature partitioning into $k$ disjoint partitions for given scene features as a method for object-centric representation learning. To this end, we propose to use minimum $s$-$t$ graph cuts as a partitioning method which is represented as a linear program. The method is topologically aware since it explicitly encodes neighborhood relationships in the image graph. To solve the graph cuts our solution relies on an efficient, scalable, and differentiable quadratic programming approximation. Optimizations specific to cut problems allow us to solve the quadratic programs and compute their gradients significantly more efficiently compared with the general quadratic programming approach. Our results show that our approach is scalable and outperforms existing methods on object discovery tasks with textured scenes and objects.",
+      "image": "pub_pervez_2022_differentiable.webp",
+      "links": [
+        {
+          "label": "OpenReview",
+          "url": "https://openreview.net/forum?id=1J-ZTr7aypY"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2210.02159.pdf"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2210.02159"
+        }
+      ],
+      "bibtex": "@inproceedings{pervez2023differentiable,\n  title     = {Differentiable Mathematical Programming for Object-Centric Representation Learning},\n  author    = {Pervez, Adeel and Lippe, Phillip and Gavves, Efstratios},\n  booktitle = {International Conference on Learning Representations (ICLR)},\n  year      = {2023},\n  url       = {https://openreview.net/forum?id=1J-ZTr7aypY}\n}"
+    },
+    {
+      "id": "pervez-2023-scalable",
+      "slug": "pervez-2023-scalable",
+      "title": "Scalable Subset Sampling with Neural Conditional Poisson Networks",
+      "authors": [
+        "Adeel Pervez",
+        "Phillip Lippe",
+        "Efstratios Gavves"
+      ],
+      "equal_contrib": false,
+      "venue": "ICLR 2023",
+      "year": 2023,
+      "sort_date": "2023-05",
+      "kind": "conference",
+      "topics": [
+        "Object-Centric Learning"
+      ],
+      "honors": [],
+      "selected": false,
+      "summary": "Differentiable k-subset sampling scaling cleanly to large candidate sets using conditional Poisson approximations.",
+      "abstract": "A number of problems in learning can be formulated in terms of the basic primitive of sampling k elements out of a universe of n elements. This subset sampling operation cannot directly be included in differentiable models and approximations are essential. Current approaches take an order sampling approach to sampling subsets and depend on differentiable approximations of the Top-k operator for selecting the largest k elements from a set. We present a simple alternative method for sampling subsets based on conditional Poisson sampling. Unlike order sampling approaches, the parallel complexity of the proposed method is independent of the subset size which makes the method scalable to large subset sizes. We adapt the procedure to make it efficient and amenable to discrete gradient approximations for use in differentiable models. Furthermore, the method also allows the subset size parameter k to be differentiable. We demonstrate our approach on model explanation, image sub-sampling and stochastic k-nearest neighbor tasks outperforming existing methods in accuracy, efficiency and scalability.",
+      "image": "pub_pervez_2023_scalable.webp",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://openreview.net/pdf?id=p8hMBcPtvju"
+        },
+        {
+          "label": "OpenReview",
+          "url": "https://openreview.net/forum?id=p8hMBcPtvju"
+        }
+      ],
+      "bibtex": "@inproceedings{pervez2023scalable,\n  title     = {Scalable Subset Sampling with Neural Conditional Poisson Networks},\n  author    = {Pervez, Adeel and Lippe, Phillip and Gavves, Efstratios},\n  booktitle = {International Conference on Learning Representations (ICLR)},\n  year      = {2023},\n  url       = {https://openreview.net/forum?id=p8hMBcPtvju}\n}"
+    },
+    {
+      "id": "loewe-2022-complex",
+      "slug": "loewe-2022-complex",
+      "title": "Complex-Valued Autoencoders for Object Discovery",
+      "authors": [
+        "Sindy Löwe",
+        "Phillip Lippe",
+        "Maja Rudolph",
+        "Max Welling"
+      ],
+      "equal_contrib": false,
+      "venue": "TMLR 2022",
+      "year": 2022,
+      "sort_date": "2022-11",
+      "kind": "journal",
+      "topics": [
+        "Object-Centric Learning",
+        "Multimodality & Vision"
+      ],
+      "honors": [],
+      "selected": false,
+      "summary": "Uses complex-valued activations whose phase aligns across pixels belonging to the same object for unsupervised object discovery.",
+      "abstract": "Object-centric representations form the basis of human perception and enable us to reason about the world and to systematically generalize to new settings. Currently, most machine learning work on unsupervised object discovery focuses on slot-based approaches, which explicitly separate the latent representations of individual objects. While the result is easily interpretable, it usually requires the design of involved architectures. In contrast to this, we propose a distributed approach to object-centric representations: the Complex AutoEncoder. Following a coding scheme theorized to underlie object representations in biological neurons, its complex-valued activations represent two messages: their magnitudes express the presence of a feature, while the relative phase differences between neurons express which features should be bound together to create joint object representations. We show that this simple and efficient approach achieves better reconstruction performance than an equivalent real-valued autoencoder on simple multi-object datasets. Additionally, we show that it achieves competitive unsupervised object discovery performance to a SlotAttention model on two datasets, and manages to disentangle objects in a third dataset where SlotAttention fails - all while being 7-70 times faster to train.",
+      "image": "pub_loewe_2022_complex.webp",
+      "links": [
+        {
+          "label": "OpenReview",
+          "url": "https://openreview.net/forum?id=1PfcmFTXoa"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2204.02075.pdf"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2204.02075"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/loeweX/ComplexAutoEncoder"
+        }
+      ],
+      "bibtex": "@article{loewe2022complex,\n  title   = {Complex-Valued Autoencoders for Object Discovery},\n  author  = {L{\\\"o}we, Sindy and Lippe, Phillip and Rudolph, Maja and Welling, Max},\n  journal = {Transactions on Machine Learning Research (TMLR)},\n  year    = {2022},\n  url     = {https://openreview.net/forum?id=1PfcmFTXoa}\n}"
+    },
+    {
+      "id": "brehmer-2022-weakly",
+      "slug": "brehmer-2022-weakly",
+      "title": "Weakly Supervised Causal Representation Learning",
+      "authors": [
+        "Johann Brehmer",
+        "Pim de Haan",
+        "Phillip Lippe",
+        "Taco Cohen"
+      ],
+      "equal_contrib": false,
+      "venue": "NeurIPS 2022",
+      "year": 2022,
+      "sort_date": "2022-12",
+      "kind": "conference",
+      "topics": [
+        "Causal RL & Discovery"
+      ],
+      "honors": [],
+      "selected": false,
+      "summary": "Identifies causal variables and graphs from pairs of observations before and after unknown single-variable interventions.",
+      "abstract": "Learning high-level causal representations together with a causal model from unstructured low-level data such as pixels is impossible from observational data alone. We prove under mild assumptions that this representation is however identifiable in a weakly supervised setting. This involves a dataset with paired samples before and after random, unknown interventions, but no further labels. We then introduce implicit latent causal models, variational autoencoders that represent causal variables and causal structure without having to optimize an explicit discrete graph structure. On simple image data, including a novel dataset of simulated robotic manipulation, we demonstrate that such models can reliably identify the causal structure and disentangle causal variables.",
+      "image": "pub_brehmer_2022_weakly.webp",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2203.16437"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2203.16437.pdf"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Qualcomm-AI-research/weakly-supervised-causal-representation-learning"
+        }
+      ],
+      "bibtex": "@inproceedings{brehmer2022weakly,\n  title     = {Weakly Supervised Causal Representation Learning},\n  author    = {Brehmer, Johann and de Haan, Pim and Lippe, Phillip and Cohen, Taco},\n  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},\n  year      = {2022},\n  url       = {https://arxiv.org/abs/2203.16437}\n}"
+    },
+    {
+      "id": "lippe-2022-intervention",
+      "slug": "lippe-2022-intervention",
+      "title": "Intervention Design for Causal Representation Learning",
+      "authors": [
+        "Phillip Lippe",
+        "Sara Magliacane",
+        "Sindy Löwe",
+        "Yuki M. Asano",
+        "Taco Cohen",
+        "Efstratios Gavves"
+      ],
+      "equal_contrib": false,
+      "venue": "UAI 2022 Workshop on Causal Representation Learning",
+      "year": 2022,
+      "sort_date": "2022-08",
+      "kind": "workshop",
+      "topics": [
+        "Causal RL & Discovery"
+      ],
+      "honors": [],
+      "selected": false,
+      "summary": "Derives minimal intervention sets required to guarantee identifiability of multidimensional causal factors.",
+      "abstract": "In this paper, we take a first step towards bringing two fields of causality closer together: intervention design and causal representation learning. Intervention design is a well studied task in classic causal discovery, which aims at finding the minimal sets of experiments under which the causal graph can be identified. Causal representation learning aims at recovering causal variables from high-dimensional entangled observations. In recent work in causal representation, interventions are exploited to improve identifiability, similarly to classic causal discovery. Hence, the same task becomes relevant in this setting as well: how many experiments are minimally needed to identify the latent causal variables? Based on the recent causal representation learning method CITRIS, we show that for K causal variables, ⌊log2(K)⌋+2 experiments are sufficient to identify causal variables from temporal, intervened sequences, which is only one more experiment than needed for classic causal discovery in the worst case. Further, we show that this bound holds empirically in experiments on a 3D rendered video dataset.",
+      "image": "pub_lippe_2022_intervention.webp",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://openreview.net/pdf?id=TpVzjh4M2hd"
+        },
+        {
+          "label": "OpenReview",
+          "url": "https://openreview.net/forum?id=TpVzjh4M2hd"
+        },
+        {
+          "label": "Poster",
+          "url": "/media/Intervention_Design_Poster_A0.pdf"
+        }
+      ],
+      "bibtex": "@inproceedings{lippe2022intervention,\n  title     = {Intervention Design for Causal Representation Learning},\n  author    = {Lippe, Phillip and Magliacane, Sara and L{\\\"o}we, Sindy and Asano, Yuki M. and Cohen, Taco and Gavves, Efstratios},\n  booktitle = {UAI 2022 Workshop on Causal Representation Learning},\n  year      = {2022},\n  url       = {https://openreview.net/forum?id=TpVzjh4M2hd}\n}"
+    },
+    {
+      "id": "lippe-2022-citris",
+      "slug": "lippe-2022-citris",
+      "title": "CITRIS: Causal Identifiability from Temporal Intervened Sequences",
+      "authors": [
+        "Phillip Lippe",
+        "Sara Magliacane",
+        "Sindy Löwe",
+        "Yuki M. Asano",
+        "Taco Cohen",
+        "Efstratios Gavves"
+      ],
+      "equal_contrib": false,
+      "venue": "ICML 2022",
+      "year": 2022,
+      "sort_date": "2022-07",
+      "kind": "conference",
+      "topics": [
+        "Causal RL & Discovery"
+      ],
+      "honors": [
+        "Spotlight"
+      ],
+      "selected": true,
+      "summary": "Causal representation learning algorithm identifying multidimensional causal factors from temporal video sequences with interventions.",
+      "abstract": "Understanding the latent causal factors of a dynamical system from visual observations is a crucial step towards agents reasoning in complex environments. In this paper, we propose CITRIS, a variational autoencoder framework that learns causal representations from temporal sequences of images in which underlying causal factors have possibly been intervened upon. In contrast to the recent literature, CITRIS exploits temporality and observing intervention targets to identify scalar and multidimensional causal factors, such as 3D rotation angles. Furthermore, by introducing a normalizing flow, CITRIS can be easily extended to leverage and disentangle representations obtained by already pretrained autoencoders. Extending previous results on scalar causal factors, we prove identifiability in a more general setting, in which only some components of a causal factor are affected by interventions. In experiments on 3D rendered image sequences, CITRIS outperforms previous methods on recovering the underlying causal variables. Moreover, using pretrained autoencoders, CITRIS can even generalize to unseen instantiations of causal factors, opening future research areas in sim-to-real generalization for causal representation learning.",
+      "image": "pub_lippe_2022_citris.webp",
+      "links": [
+        {
+          "label": "PMLR",
+          "url": "https://proceedings.mlr.press/v162/lippe22a.html"
+        },
+        {
+          "label": "PDF",
+          "url": "https://proceedings.mlr.press/v162/lippe22a/lippe22a.pdf"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/phlippe/CITRIS"
+        },
+        {
+          "label": "Poster",
+          "url": "/media/CITRIS_Poster.pdf"
+        },
+        {
+          "label": "Slides",
+          "url": "/media/CITRIS_Slides.pdf"
+        },
+        {
+          "label": "Video",
+          "url": "https://slideslive.com/38984108"
+        }
+      ],
+      "bibtex": "@inproceedings{lippe2022citris,\n  title     = {{CITRIS}: Causal Identifiability from Temporal Intervened Sequences},\n  author    = {Lippe, Phillip and Magliacane, Sara and L{\\\"o}we, Sindy and Asano, Yuki M. and Cohen, Taco and Gavves, Efstratios},\n  booktitle = {Proceedings of the 39th International Conference on Machine Learning (ICML)},\n  series    = {Proceedings of Machine Learning Research},\n  volume    = {162},\n  pages     = {13557--13603},\n  year      = {2022},\n  publisher = {PMLR},\n  url       = {https://proceedings.mlr.press/v162/lippe22a.html}\n}"
+    },
+    {
+      "id": "lippe-2022-diversifying",
+      "slug": "lippe-2022-diversifying",
+      "title": "Simultaneously Improving Utility and User Experience in Task-Oriented Dialogue Systems",
+      "authors": [
+        "Phillip Lippe",
+        "Pengjie Ren",
+        "Hinda Haned",
+        "Bart Voorn",
+        "Maarten de Rijke"
+      ],
+      "equal_contrib": false,
+      "venue": "SIGIR 2022 Workshop on eCommerce",
+      "year": 2022,
+      "sort_date": "2022-07",
+      "kind": "workshop",
+      "topics": [
+        "NLP & Dialogue"
+      ],
+      "honors": [],
+      "selected": false,
+      "summary": "Prototype-guided paraphrasing framework (P2-Net) improving response diversity and user experience in task-oriented dialogue.",
+      "abstract": "Existing methods for Dialogue Response Generation (DRG) in Task-oriented Dialogue Systems (TDSs) can be grouped into two categories: template-based and corpus-based. The former prepare a collection of response templates in advance and fill the slots with system actions to produce system responses at runtime. The latter generate system responses token by token by taking system actions into account. While template-based DRG provides high precision and highly predictable responses, they usually lack in terms of generating diverse and natural responses when compared to (neural) corpus-based approaches. Conversely, while corpus-based DRG methods are able to generate natural responses, we cannot guarantee their precision or predictability. Moreover, the diversity of responses produced by today’s corpus-based DRG methods is still limited. We propose to combine the merits of template-based and corpus-based DRGs by introducing a prototype-based, paraphrasing neural network, called P2-Net, which aims to enhance quality of the responses in terms of both precision and diversity. Instead of generating a response from scratch, P2-Net generates system responses by paraphrasing template-based responses. To guarantee the precision of responses, P2-Net learns to separate a response into its semantics, context influence, and paraphrasing noise, and to keep the semantics unchanged during paraphrasing. To introduce diversity, P2-Net randomly samples previous conversational utterances as prototypes, from which the model can then extract speaking style information. We conduct extensive experiments on the MultiWOZ dataset with both automatic and human evaluations. The results show that P2-Net achieves a significant improvement in diversity while preserving the semantics of responses.",
+      "image": "pub_lippe_2022_diversifying.webp",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2008.03391"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2008.03391.pdf"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/phlippe/P2_Net"
+        },
+        {
+          "label": "Slides",
+          "url": "/media/SIGIReCOM_Dialog_Slides.pdf"
+        }
+      ],
+      "bibtex": "@inproceedings{lippe2022simultaneously,\n  title     = {Simultaneously Improving Utility and User Experience in Task-Oriented Dialogue Systems},\n  author    = {Lippe, Phillip and Ren, Pengjie and Haned, Hinda and Voorn, Bart and de Rijke, Maarten},\n  booktitle = {Proceedings of the 2022 SIGIR Workshop on eCommerce (SIGIR eCom)},\n  year      = {2022},\n  url       = {https://arxiv.org/abs/2008.03391}\n}"
+    },
+    {
+      "id": "langedijk-2022-metalearning",
+      "slug": "langedijk-2022-metalearning",
+      "title": "Meta-Learning for Fast Cross-Lingual Adaptation in Dependency Parsing",
+      "authors": [
+        "Anna Langedijk*",
+        "Verna Dankers*",
+        "Phillip Lippe*",
+        "Sander Bos",
+        "Bryan Cardenas Guevara",
+        "Helen Yannakoudakis",
+        "Ekaterina Shutova"
+      ],
+      "equal_contrib": true,
+      "venue": "ACL 2022",
+      "year": 2022,
+      "sort_date": "2022-05",
+      "kind": "conference",
+      "topics": [
+        "NLP & Dialogue"
+      ],
+      "honors": [],
+      "selected": false,
+      "summary": "Applies MAML-based meta-learning to mBERT for few-shot cross-lingual adaptation in Universal Dependencies parsing.",
+      "abstract": "Meta-learning, or learning to learn, is a technique that can help to overcome resource scarcity in cross-lingual NLP problems, by enabling fast adaptation to new tasks. We apply model-agnostic meta-learning (MAML) to the task of cross-lingual dependency parsing. We train our model on a diverse set of languages to learn a parameter initialization that can adapt quickly to new languages. We find that meta-learning with pre-training can significantly improve upon the performance of language transfer and standard supervised learning baselines for a variety of unseen, typologically diverse, and low-resource languages, in a few-shot learning setup.",
+      "image": "",
+      "links": [
+        {
+          "label": "ACL Anthology",
+          "url": "https://aclanthology.org/2022.acl-long.582/"
+        },
+        {
+          "label": "PDF",
+          "url": "https://aclanthology.org/2022.acl-long.582.pdf"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2104.04736"
+        }
+      ],
+      "bibtex": "@inproceedings{langedijk2022metalearning,\n  title     = {Meta-Learning for Fast Cross-Lingual Adaptation in Dependency Parsing},\n  author    = {Langedijk, Anna and Dankers, Verna and Lippe, Phillip and Bos, Sander and Cardenas Guevara, Bryan and Yannakoudakis, Helen and Shutova, Ekaterina},\n  booktitle = {Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},\n  pages     = {8503--8520},\n  year      = {2022},\n  publisher = {Association for Computational Linguistics},\n  url       = {https://aclanthology.org/2022.acl-long.582/}\n}"
+    },
+    {
+      "id": "lippe-2021-enco",
+      "slug": "lippe-2021-enco",
+      "title": "Efficient Neural Causal Discovery without Acyclicity Constraints",
+      "authors": [
+        "Phillip Lippe",
+        "Taco Cohen",
+        "Efstratios Gavves"
+      ],
+      "equal_contrib": false,
+      "venue": "ICLR 2022",
+      "year": 2022,
+      "sort_date": "2022-04",
+      "kind": "conference",
+      "topics": [
+        "Causal RL & Discovery"
+      ],
+      "honors": [
+        "CausalUAI 2021 Oral"
+      ],
+      "selected": true,
+      "summary": "Introduces ENCO, a continuous-optimization causal discovery method separating edge existence and orientation to scale to 1,000-variable graphs.",
+      "abstract": "Learning the structure of a causal graphical model using both observational and interventional data is a fundamental problem in many scientific fields. A promising direction is continuous optimization for score-based methods, which efficiently learns the causal graph in a data-driven manner. However, to date, those methods require constrained optimization to enforce acyclicity or lack convergence guarantees. In this paper, we present ENCO, an efficient structure learning method for directed, acyclic causal graph leveraging observational and interventional data. ENCO formulates the graph search as an optimization of independent edge likelihoods, with the edge orientation being modeled as a separate parameter. Consequently, we can provide convergence guarantees of ENCO under mild conditions without constraining the score function with respect to acyclicity. In experiments, we show that ENCO can efficiently recover graphs with hundreds of nodes, an order of magnitude larger than what was previously possible.",
+      "image": "pub_lippe_2021_enco.webp",
+      "links": [
+        {
+          "label": "OpenReview",
+          "url": "https://openreview.net/forum?id=eYciPrLuUhG"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2107.10483.pdf"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2107.10483"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/phlippe/ENCO"
+        },
+        {
+          "label": "Workshop PDF",
+          "url": "/media/ENCO_CausalUAI_Camera_Ready.pdf"
+        },
+        {
+          "label": "Poster",
+          "url": "/media/ENCO_Poster.pdf"
+        },
+        {
+          "label": "Slides",
+          "url": "/media/ENCO_Slides.pdf"
+        },
+        {
+          "label": "Video",
+          "url": "https://www.youtube.com/watch?v=ro_5FqiS5qU"
+        }
+      ],
+      "bibtex": "@inproceedings{lippe2022enco,\n  title     = {Efficient Neural Causal Discovery without Acyclicity Constraints},\n  author    = {Lippe, Phillip and Cohen, Taco and Gavves, Efstratios},\n  booktitle = {International Conference on Learning Representations (ICLR)},\n  year      = {2022},\n  url       = {https://openreview.net/forum?id=eYciPrLuUhG}\n}"
+    },
+    {
+      "id": "suk-2021-mesh",
+      "slug": "suk-2021-mesh",
+      "title": "Mesh Convolutional Neural Networks for Wall Shear Stress Estimation in 3D Artery Models",
+      "authors": [
+        "Julian Suk",
+        "Pim de Haan",
+        "Phillip Lippe",
+        "Christoph Brune",
+        "Jelmer M. Wolterink"
+      ],
+      "equal_contrib": false,
+      "venue": "STACOM @ MICCAI 2021 (LNCS)",
+      "year": 2021,
+      "sort_date": "2021-09",
+      "kind": "workshop",
+      "topics": [
+        "Scientific ML"
+      ],
+      "honors": [],
+      "selected": false,
+      "summary": "Applies gauge-equivariant mesh convolutions to estimate wall shear stress on 3D coronary artery surface meshes.",
+      "abstract": "Computational fluid dynamics (CFD) is a valuable tool for personalised, non-invasive evaluation of hemodynamics in arteries, but its complexity and time-consuming nature prohibit large-scale use in practice. Recently, the use of deep learning for rapid estimation of CFD parameters like wall shear stress (WSS) on surface meshes has been investigated. However, existing approaches typically depend on a hand-crafted re-parametrisation of the surface mesh to match convolutional neural network architectures. In this work, we propose to instead use mesh convolutional neural networks that directly operate on the same finite-element surface mesh as used in CFD. We train and evaluate our method on two datasets of synthetic coronary artery models with and without bifurcation, using a ground truth obtained from CFD simulation. We show that our flexible deep learning model can accurately predict 3D WSS vectors on this surface mesh. Our method processes new meshes in less than 5 [s], consistently achieves a normalised mean absolute error of ≤ 1.6 [%], and peaks at 90.5 [%] median approximation accuracy over the held-out test set, comparing favorably to previously published work. This shows the feasibility of CFD surrogate modelling using mesh convolutional neural networks for hemodynamic parameter estimation in artery models.",
+      "image": "pub_suk_2021_mesh.webp",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1007/978-3-030-93722-5_11"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2109.04797.pdf"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2109.04797"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/sukjulian/coronary-mesh-convolution"
+        }
+      ],
+      "bibtex": "@inproceedings{suk2021mesh,\n  title     = {Mesh Convolutional Neural Networks for Wall Shear Stress Estimation in {3D} Artery Models},\n  author    = {Suk, Julian and de Haan, Pim and Lippe, Phillip and Brune, Christoph and Wolterink, Jelmer M.},\n  booktitle = {Statistical Atlases and Computational Models of the Heart (STACOM @ MICCAI)},\n  series    = {Lecture Notes in Computer Science},\n  pages     = {93--102},\n  year      = {2022},\n  publisher = {Springer},\n  doi       = {10.1007/978-3-030-93722-5_11}\n}"
+    },
+    {
+      "id": "kiela-2021-hateful",
+      "slug": "kiela-2021-hateful",
+      "title": "The Hateful Memes Challenge: Competition Report",
+      "authors": [
+        "Douwe Kiela",
+        "Hamed Firooz",
+        "Aravind Mohan",
+        "Vedanuj Goswami",
+        "Amanpreet Singh",
+        "Phillip Lippe",
+        "et al."
+      ],
+      "equal_contrib": false,
+      "venue": "NeurIPS 2020 Competition Track (PMLR v133, 2021)",
+      "year": 2021,
+      "sort_date": "2021-08",
+      "kind": "conference",
+      "topics": [
+        "Multimodality & Vision",
+        "NLP & Dialogue"
+      ],
+      "honors": [],
+      "selected": false,
+      "summary": "Official NeurIPS 2020 competition report analyzing winning multimodal architectures for hateful meme detection.",
+      "abstract": "Machine learning and artificial intelligence play an ever more crucial role in mitigating important societal problems, such as the prevalence of hate speech. We describe the Hateful Memes Challenge competition, held at NeurIPS 2020, focusing on multimodal hate speech. The aim of the challenge is to facilitate further research into multimodal reasoning and understanding.",
+      "image": "",
+      "links": [
+        {
+          "label": "PMLR",
+          "url": "https://proceedings.mlr.press/v133/kiela21a.html"
+        },
+        {
+          "label": "PDF",
+          "url": "https://proceedings.mlr.press/v133/kiela21a/kiela21a.pdf"
+        }
+      ],
+      "bibtex": "@inproceedings{kiela2021hateful,\n  title     = {The Hateful Memes Challenge: Competition Report},\n  author    = {Kiela, Douwe and Firooz, Hamed and Mohan, Aravind and Goswami, Vedanuj and Singh, Amanpreet and Fitzpatrick, Casey A. and Bull, Peter and Lipstein, Greg and Nelli, Tony and Zhu, Ron and Muennighoff, Niklas and Velioglu, Riza and Rose, Jewgeni and Lippe, Phillip and Holla, Nithin and Chandra, Shantanu and Rajamanickam, Santhosh and Antoniou, Georgios and Shutova, Ekaterina and Yannakoudakis, Helen and Sandulescu, Vlad and Ozertem, Umut and Pantel, Patrick and Specia, Lucia and Parikh, Devi},\n  booktitle = {Proceedings of the NeurIPS 2020 Competition and Demonstration Track},\n  series    = {Proceedings of Machine Learning Research},\n  volume    = {133},\n  pages     = {344--360},\n  year      = {2021},\n  publisher = {PMLR},\n  url       = {https://proceedings.mlr.press/v133/kiela21a.html}\n}"
+    },
+    {
+      "id": "lippe-2021-categorical",
+      "slug": "lippe-2021-categorical",
+      "title": "Categorical Normalizing Flows via Continuous Transformations",
+      "authors": [
+        "Phillip Lippe",
+        "Efstratios Gavves"
+      ],
+      "equal_contrib": false,
+      "venue": "ICLR 2021",
+      "year": 2021,
+      "sort_date": "2021-05",
+      "kind": "conference",
+      "topics": [
+        "Multimodality & Vision",
+        "NLP & Dialogue"
+      ],
+      "honors": [],
+      "selected": true,
+      "summary": "Learnable variational encoding of discrete categorical variables into continuous normalizing flows, applied to language and GraphCNF molecule generation.",
+      "abstract": "Despite their popularity, to date, the application of normalizing flows on categorical data stays limited. The current practice of using dequantization to map discrete data to a continuous space is inapplicable as categorical data has no intrinsic order. Instead, categorical data have complex and latent relations that must be inferred, like the synonymy between words. In this paper, we investigate Categorical Normalizing Flows, that is normalizing flows for categorical data. By casting the encoding of categorical data in continuous space as a variational inference problem, we jointly optimize the continuous representation and the model likelihood. Using a factorized decoder, we introduce an inductive bias to model any interactions in the normalizing flow. As a consequence, we do not only simplify the optimization compared to having a joint decoder, but also make it possible to scale up to a large number of categories that is currently impossible with discrete normalizing flows. Based on Categorical Normalizing Flows, we propose GraphCNF a permutation-invariant generative model on graphs. GraphCNF implements a three step approach modeling the nodes, edges, and adjacency matrix stepwise to increase efficiency. On molecule generation, GraphCNF outperforms both one-shot and autoregressive flow-based state-of-the-art.",
+      "image": "pub_lippe_2021_categorical.webp",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://openreview.net/pdf?id=-GLNZeVDuik"
+        },
+        {
+          "label": "OpenReview",
+          "url": "https://openreview.net/forum?id=-GLNZeVDuik"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/phlippe/CategoricalNF"
+        },
+        {
+          "label": "Essay",
+          "url": "{{REL:essay}}"
+        },
+        {
+          "label": "Poster",
+          "url": "/media/CategoricalNF_Poster.pdf"
+        },
+        {
+          "label": "Slides",
+          "url": "/media/CategoricalNF_Slides.pdf"
+        }
+      ],
+      "bibtex": "@inproceedings{lippe2021categorical,\n  title     = {Categorical Normalizing Flows via Continuous Transformations},\n  author    = {Lippe, Phillip and Gavves, Efstratios},\n  booktitle = {International Conference on Learning Representations (ICLR)},\n  year      = {2021},\n  url       = {https://openreview.net/forum?id=-GLNZeVDuik}\n}"
+    },
+    {
+      "id": "lippe-2020-multimodal",
+      "slug": "lippe-2020-multimodal",
+      "title": "A Multimodal Framework for the Detection of Hateful Memes",
+      "authors": [
+        "Phillip Lippe",
+        "Nithin Holla",
+        "Shantanu Chandra",
+        "Santhosh Rajamanickam",
+        "Georgios Antoniou",
+        "Ekaterina Shutova",
+        "Helen Yannakoudakis"
+      ],
+      "equal_contrib": false,
+      "venue": "NeurIPS 2020 Competition Track (arXiv)",
+      "year": 2020,
+      "sort_date": "2020-12",
+      "kind": "report",
+      "topics": [
+        "Multimodality & Vision",
+        "NLP & Dialogue"
+      ],
+      "honors": [
+        "4th Place, NeurIPS 2020 Challenge"
+      ],
+      "selected": false,
+      "summary": "Ensembled vision-language UNITER framework achieving 4th place out of 3,100+ participants in Facebook AI's Hateful Memes Challenge.",
+      "abstract": "An increasingly common expression of online hate speech is multimodal in nature and comes in the form of memes. Designing systems to automatically detect hateful content is of paramount importance if we are to mitigate its undesirable effects on the society at large. The detection of multimodal hate speech is an intrinsically difficult and open problem: memes convey a message using both images and text and, hence, require multimodal reasoning and joint visual and language understanding. In this work, we seek to advance this line of research and develop a multimodal framework for the detection of hateful memes. We improve the performance of existing multimodal approaches beyond simple fine-tuning and, among others, show the effectiveness of upsampling of contrastive examples to encourage multimodality and ensemble learning based on cross-validation to improve robustness. We furthermore analyze model misclassifications and discuss a number of hypothesis-driven augmentations and their effects on performance, presenting important implications for future research in the field. Our best approach comprises an ensemble of UNITER-based models and achieves an AUROC score of 80.53, placing us 4th on phase 2 of the 2020 Hateful Memes Challenge organized by Facebook.",
+      "image": "pub_lippe_2020_multimodal.webp",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2012.12871"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2012.12871.pdf"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Nithin-Holla/meme_challenge"
+        },
+        {
+          "label": "Slides",
+          "url": "/media/HatefulMemes_NeurIPS2020.pdf"
+        }
+      ],
+      "bibtex": "@article{lippe2020multimodal,\n  title   = {A Multimodal Framework for the Detection of Hateful Memes},\n  author  = {Lippe, Phillip and Holla, Nithin and Chandra, Shantanu and Rajamanickam, Santhosh and Antoniou, Georgios and Shutova, Ekaterina and Yannakoudakis, Helen},\n  journal = {arXiv preprint arXiv:2012.12871},\n  year    = {2020},\n  url     = {https://arxiv.org/abs/2012.12871}\n}"
+    },
+    {
+      "id": "lippe-2018-deep",
+      "slug": "lippe-2018-deep",
+      "title": "Deep Reasoning: Hardware Accelerated Artificial Intelligence",
+      "authors": [
+        "Phillip Lippe",
+        "Stephan Schulz"
+      ],
+      "equal_contrib": false,
+      "venue": "Deduktionstreffen 2018",
+      "year": 2018,
+      "sort_date": "2018-09",
+      "kind": "workshop",
+      "topics": [
+        "NLP & Dialogue"
+      ],
+      "honors": [],
+      "selected": false,
+      "summary": "Neural premise selection and clause guidance for first-order automated theorem proving in E Prover.",
+      "abstract": "Most modern first-order theorem provers rely on methods like Superposition and Resolution, where implications of a clause set are computed to eventually generate the empty clause. The chronological order of computing inferences is a key aspect of proof search and is crucial for the system’s performance. It is typically controlled by a clause selection heuristic. For the task of clause selection, we present a novel heuristic based on artificial neural networks. Deep Learning has demonstrated significant success in several domains. In our approach, clauses are first embedded by a vocabulary that is learned during training and shares features among similar symbols. Compression of clauses to a fixed size is implemented by combining the concepts of dilated convolutions and a dense block to ensure a broad context. The features of a clause to be evaluated are combined with features of the negated conjecture and of the original axiom set, and are processed by a small classifier network. The training is optimized by extensive negative mining and a novel loss function. The heuristic is integrated and tested in the state of the art theorem prover E. In experiments, the network correctly classifies over 90% of all clauses in the test data set with respect to the question if they are useful for the proof or not. However, despite hardware acceleration, the Deep Learning based evaluation currently is several orders of magnitude slower than conventional heuristics, and hence only one from a sample of 25 new proof problems can be solved with the developed technique, highlighting the challenge for future work.",
+      "image": "pub_lippe_2018_deep.webp",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "/media/DeepReasoning_Lippe.pdf"
+        },
+        {
+          "label": "Poster",
+          "url": "/media/DeepReasoning_Poster.pdf"
+        },
+        {
+          "label": "Slides",
+          "url": "https://easychair.org/smart-slide/slide/GFxg"
+        }
+      ],
+      "bibtex": "@inproceedings{lippe2018deep,\n  title     = {Deep Reasoning: Hardware Accelerated Artificial Intelligence},\n  author    = {Lippe, Phillip and Schulz, Stephan},\n  booktitle = {Deduktionstreffen},\n  year      = {2018}\n}"
+    }
+  ],
+  "tutorials": {
+    "subtitle": "The UvA Deep Learning Tutorials — started in 2020, integrated into PyTorch Lightning in 2021, and still actively maintained at UvA (DL1 Fall 2025, DL2 Spring 2026) — alongside open-source repositories and writing.",
+    "home_subtitle": "Open-source Jupyter notebooks (3,200+ stars on GitHub), actively taught and maintained at UvA.",
+    "docs_url": "https://uvadlc-notebooks.readthedocs.io/en/latest/",
+    "github_url": "https://github.com/phlippe/uvadlc_notebooks",
+    "youtube_url": "https://www.youtube.com/playlist?list=PLdlPlO1QhMiAkedeu0aJixfkknLRxk1nA",
+    "bibtex": "@misc{lippe2025uvadlc,\n  title        = {{UvA Deep Learning Tutorials}},\n  author       = {Phillip Lippe},\n  year         = {2025},\n  howpublished = {\\url{https://uvadlc-notebooks.readthedocs.io/en/latest/}}\n}",
+    "series": [
+      {
+        "id": "scaling",
+        "title": "Training Models at Scale",
+        "meta": "10 notebooks + overview · JAX & Flax · Mar 2024",
+        "description": "Data, FSDP, pipeline, tensor, and 3D parallelism implemented from scratch in JAX and Flax.",
+        "cover_light": "tut_scaling_light.webp",
+        "cover_dark": "tut_scaling_dark.webp",
+        "track_id": "scaling",
+        "links": [
+          {
+            "label": "Notebooks",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/scaling/JAX/overview.html"
+          },
+          {
+            "label": "GitHub",
+            "url": "https://github.com/phlippe/uvadlc_notebooks/tree/master/docs/tutorial_notebooks/scaling/JAX"
+          }
+        ]
+      },
+      {
+        "id": "jax",
+        "title": "JAX + Flax Tutorials",
+        "meta": "11 tutorials · Jun 2022",
+        "description": "One-to-one translations of the core PyTorch tutorials into JAX and Flax for side-by-side learning.",
+        "cover_light": "tut_jax_light.webp",
+        "cover_dark": "tut_jax_dark.webp",
+        "track_id": "dl1-jax",
+        "links": [
+          {
+            "label": "Notebooks",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/JAX/tutorial2/Introduction_to_JAX.html"
+          },
+          {
+            "label": "GitHub",
+            "url": "https://github.com/phlippe/uvadlc_notebooks/tree/master/docs/tutorial_notebooks/JAX"
+          }
+        ]
+      },
+      {
+        "id": "pytorch",
+        "title": "PyTorch & Lightning",
+        "meta": "14 tutorials · Since 2020",
+        "description": "Core deep learning architectures and training. Integrated as official PyTorch Lightning tutorials in 2021.",
+        "cover_light": "tut_pytorch_light.webp",
+        "cover_dark": "tut_pytorch_dark.webp",
+        "track_id": "dl1-pytorch",
+        "links": [
+          {
+            "label": "Docs",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/"
+          },
+          {
+            "label": "Videos",
+            "url": "https://www.youtube.com/playlist?list=PLdlPlO1QhMiAkedeu0aJixfkknLRxk1nA"
+          }
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": "scaling",
+        "label": "Training Models at Scale",
+        "description": "Modular, from-scratch distributed training in JAX with Flax using shard_map across five parts. Runs on a single CPU and transfers to multi-GPU or TPU hardware without changes, with 8-GPU node reference profiles for most implementations.",
+        "entries": [
+          {
+            "code": "0.0",
+            "title": "Overview",
+            "tag": "Overview",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/scaling/JAX/overview.html"
+          },
+          {
+            "code": "1.1",
+            "title": "Training Larger Models on a Single GPU",
+            "tag": "Single-GPU",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/scaling/JAX/single_gpu_techniques.html"
+          },
+          {
+            "code": "1.2",
+            "title": "Profiling and Scaling Single-GPU Transformer Models",
+            "tag": "Single-GPU",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/scaling/JAX/single_gpu_transformer.html"
+          },
+          {
+            "code": "2.1",
+            "title": "Introduction to Distributed Computing in JAX",
+            "tag": "Data",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/scaling/JAX/data_parallel_intro.html"
+          },
+          {
+            "code": "2.2",
+            "title": "(Fully-Sharded) Data Parallelism",
+            "tag": "FSDP",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/scaling/JAX/data_parallel_fsdp.html"
+          },
+          {
+            "code": "3.1",
+            "title": "Pipeline Parallelism",
+            "tag": "Pipeline",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/scaling/JAX/pipeline_parallel_simple.html"
+          },
+          {
+            "code": "3.2",
+            "title": "Looping Pipelines",
+            "tag": "Pipeline",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/scaling/JAX/pipeline_parallel_looping.html"
+          },
+          {
+            "code": "4.1",
+            "title": "Tensor Parallelism",
+            "tag": "Tensor",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/scaling/JAX/tensor_parallel_simple.html"
+          },
+          {
+            "code": "4.2",
+            "title": "Asynchronous Linear Layers with Tensor Parallelism",
+            "tag": "Tensor",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/scaling/JAX/tensor_parallel_async.html"
+          },
+          {
+            "code": "4.3",
+            "title": "Tensor Parallelism for Transformer Models",
+            "tag": "Tensor",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/scaling/JAX/tensor_parallel_transformer.html"
+          },
+          {
+            "code": "5.1",
+            "title": "3D Parallelism",
+            "tag": "3D",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/scaling/JAX/3d_parallelism.html"
+          }
+        ]
+      },
+      {
+        "id": "dl1-pytorch",
+        "label": "DL1 · PyTorch",
+        "description": "Core Deep Learning 1 course notebooks written in PyTorch and PyTorch Lightning, pairing mathematical intuition with clean from-scratch implementations.",
+        "entries": [
+          {
+            "code": "T2",
+            "title": "Introduction to PyTorch",
+            "tag": "Basics",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial2/Introduction_to_PyTorch.html",
+            "twin_label": "JAX",
+            "twin_url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/JAX/tutorial2/Introduction_to_JAX.html"
+          },
+          {
+            "code": "T3",
+            "title": "Activation Functions",
+            "tag": "Basics",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial3/Activation_Functions.html",
+            "twin_label": "JAX",
+            "twin_url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/JAX/tutorial3/Activation_Functions.html"
+          },
+          {
+            "code": "T4",
+            "title": "Optimization and Initialization",
+            "tag": "Training",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial4/Optimization_and_Initialization.html",
+            "twin_label": "JAX",
+            "twin_url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/JAX/tutorial4/Optimization_and_Initialization.html"
+          },
+          {
+            "code": "T5",
+            "title": "Inception, ResNet and DenseNet",
+            "tag": "CNNs",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial5/Inception_ResNet_DenseNet.html",
+            "twin_label": "JAX",
+            "twin_url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/JAX/tutorial5/Inception_ResNet_DenseNet.html"
+          },
+          {
+            "code": "T6",
+            "title": "Transformers and Multi-Head Attention",
+            "tag": "Transformers",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial6/Transformers_and_MHAttention.html",
+            "twin_label": "JAX",
+            "twin_url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/JAX/tutorial6/Transformers_and_MHAttention.html"
+          },
+          {
+            "code": "T7",
+            "title": "Graph Neural Networks",
+            "tag": "GNNs",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial7/GNN_overview.html",
+            "twin_label": "JAX",
+            "twin_url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/JAX/tutorial7/GNN_overview.html"
+          },
+          {
+            "code": "T8",
+            "title": "Deep Energy-Based Models",
+            "tag": "Generative",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial8/Deep_Energy_Models.html"
+          },
+          {
+            "code": "T9",
+            "title": "Deep Autoencoders",
+            "tag": "Generative",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial9/AE_CIFAR10.html",
+            "twin_label": "JAX",
+            "twin_url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/JAX/tutorial9/AE_CIFAR10.html"
+          },
+          {
+            "code": "T10",
+            "title": "Adversarial Attacks",
+            "tag": "Robustness",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial10/Adversarial_Attacks.html"
+          },
+          {
+            "code": "T11",
+            "title": "Normalizing Flows for Image Modeling",
+            "tag": "Generative",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial11/NF_image_modeling.html",
+            "twin_label": "JAX",
+            "twin_url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/JAX/tutorial11/NF_image_modeling.html"
+          },
+          {
+            "code": "T12",
+            "title": "Autoregressive Image Modeling",
+            "tag": "Generative",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial12/Autoregressive_Image_Modeling.html",
+            "twin_label": "JAX",
+            "twin_url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/JAX/tutorial12/Autoregressive_Image_Modeling.html"
+          },
+          {
+            "code": "T15",
+            "title": "Vision Transformers",
+            "tag": "Transformers",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial15/Vision_Transformer.html",
+            "twin_label": "JAX",
+            "twin_url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/JAX/tutorial15/Vision_Transformer.html"
+          },
+          {
+            "code": "T16",
+            "title": "Meta-Learning: Learning to Learn",
+            "tag": "Meta-Learning",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial16/Meta_Learning.html"
+          },
+          {
+            "code": "T17",
+            "title": "Self-Supervised Contrastive Learning with SimCLR",
+            "tag": "SSL",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial17/SimCLR.html",
+            "twin_label": "JAX",
+            "twin_url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/JAX/tutorial17/SimCLR.html"
+          }
+        ]
+      },
+      {
+        "id": "dl1-jax",
+        "label": "DL1 · JAX + Flax",
+        "description": "Direct one-to-one translations of the Deep Learning 1 tutorials into functional JAX and Flax, highlighting jit, vmap, PRNG keys, and PyTrees.",
+        "entries": [
+          {
+            "code": "J2",
+            "title": "Introduction to JAX + Flax",
+            "tag": "Basics",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/JAX/tutorial2/Introduction_to_JAX.html",
+            "twin_label": "PyTorch",
+            "twin_url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial2/Introduction_to_PyTorch.html"
+          },
+          {
+            "code": "J3",
+            "title": "Activation Functions (JAX)",
+            "tag": "Basics",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/JAX/tutorial3/Activation_Functions.html",
+            "twin_label": "PyTorch",
+            "twin_url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial3/Activation_Functions.html"
+          },
+          {
+            "code": "J4",
+            "title": "Optimization and Initialization (JAX)",
+            "tag": "Training",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/JAX/tutorial4/Optimization_and_Initialization.html",
+            "twin_label": "PyTorch",
+            "twin_url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial4/Optimization_and_Initialization.html"
+          },
+          {
+            "code": "J5",
+            "title": "Inception, ResNet and DenseNet (JAX)",
+            "tag": "CNNs",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/JAX/tutorial5/Inception_ResNet_DenseNet.html",
+            "twin_label": "PyTorch",
+            "twin_url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial5/Inception_ResNet_DenseNet.html"
+          },
+          {
+            "code": "J6",
+            "title": "Transformers and Multi-Head Attention (JAX)",
+            "tag": "Transformers",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/JAX/tutorial6/Transformers_and_MHAttention.html",
+            "twin_label": "PyTorch",
+            "twin_url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial6/Transformers_and_MHAttention.html"
+          },
+          {
+            "code": "J7",
+            "title": "Graph Neural Networks (JAX)",
+            "tag": "GNNs",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/JAX/tutorial7/GNN_overview.html",
+            "twin_label": "PyTorch",
+            "twin_url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial7/GNN_overview.html"
+          },
+          {
+            "code": "J9",
+            "title": "Deep Autoencoders (JAX)",
+            "tag": "Generative",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/JAX/tutorial9/AE_CIFAR10.html",
+            "twin_label": "PyTorch",
+            "twin_url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial9/AE_CIFAR10.html"
+          },
+          {
+            "code": "J11",
+            "title": "Normalizing Flows for Image Modeling (JAX)",
+            "tag": "Generative",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/JAX/tutorial11/NF_image_modeling.html",
+            "twin_label": "PyTorch",
+            "twin_url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial11/NF_image_modeling.html"
+          },
+          {
+            "code": "J12",
+            "title": "Autoregressive Image Modeling (JAX)",
+            "tag": "Generative",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/JAX/tutorial12/Autoregressive_Image_Modeling.html",
+            "twin_label": "PyTorch",
+            "twin_url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial12/Autoregressive_Image_Modeling.html"
+          },
+          {
+            "code": "J15",
+            "title": "Vision Transformers (JAX)",
+            "tag": "Transformers",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/JAX/tutorial15/Vision_Transformer.html",
+            "twin_label": "PyTorch",
+            "twin_url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial15/Vision_Transformer.html"
+          },
+          {
+            "code": "J17",
+            "title": "Self-Supervised Contrastive Learning with SimCLR (JAX)",
+            "tag": "SSL",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/JAX/tutorial17/SimCLR.html",
+            "twin_label": "PyTorch",
+            "twin_url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial17/SimCLR.html"
+          }
+        ]
+      },
+      {
+        "id": "guides-dl2",
+        "label": "Guides & DL2",
+        "description": "Practical research engineering guides (clusters, debugging, PyTorch & JAX workflows) plus selected Deep Learning 2 advanced course modules.",
+        "entries": [
+          {
+            "code": "G1",
+            "title": "Working with the Snellius / Lisa Cluster",
+            "tag": "Guide",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial1/Lisa_Cluster.html"
+          },
+          {
+            "code": "G2",
+            "title": "Research Projects with PyTorch",
+            "tag": "Guide",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/guide2/Research_Projects.html"
+          },
+          {
+            "code": "G3",
+            "title": "Debugging PyTorch Models",
+            "tag": "Guide",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/guide3/Debugging_PyTorch.html"
+          },
+          {
+            "code": "G4",
+            "title": "Research Projects with JAX",
+            "tag": "Guide",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/guide4/Research_Projects_with_JAX.html"
+          },
+          {
+            "code": "DL2",
+            "title": "Regular Group Convolutions (Geometric DL)",
+            "tag": "DL2",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/DL2/Geometric_deep_learning/tutorial1_regular_group_convolutions.html"
+          },
+          {
+            "code": "DL2",
+            "title": "Steerable CNNs (Geometric DL)",
+            "tag": "DL2",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/DL2/Geometric_deep_learning/tutorial2_steerable_cnns.html"
+          },
+          {
+            "code": "DL2",
+            "title": "Advanced Normalizing Flows",
+            "tag": "DL2",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/DL2/Advanced_Generative_Models/Normalizing_flows/advancednormflow.html"
+          },
+          {
+            "code": "DL2",
+            "title": "Hyperparameter Search",
+            "tag": "DL2",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/DL2/High-performant_DL/hyperparameter_search/hpdlhyperparam.html"
+          },
+          {
+            "code": "DL2",
+            "title": "Multi-GPU Training",
+            "tag": "DL2",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/DL2/High-performant_DL/Multi_GPU/hpdlmultigpu.html"
+          },
+          {
+            "code": "DL2",
+            "title": "Neural ODEs and Dynamical Systems",
+            "tag": "DL2",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/DL2/Dynamical_systems/dynamical_systems_neural_odes.html"
+          },
+          {
+            "code": "DL2",
+            "title": "Differentiable Subset Sampling",
+            "tag": "DL2",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/DL2/sampling/subsets.html"
+          },
+          {
+            "code": "DL2",
+            "title": "Causal Representation Learning with CITRIS",
+            "tag": "DL2",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/DL2/Causality_and_CRL/citris-tutorial.html"
+          }
+        ]
+      }
+    ],
+    "repos": [
+      {
+        "name": "phlippe/uvadlc_notebooks",
+        "url": "https://github.com/phlippe/uvadlc_notebooks",
+        "stars": "3.2k",
+        "lang": "Jupyter",
+        "description": "UvA Deep Learning Tutorials in PyTorch, JAX/Flax, and Training Models at Scale."
+      },
+      {
+        "name": "NX-AI/xlstm-jax",
+        "url": "https://github.com/NX-AI/xlstm-jax",
+        "stars": "140+",
+        "lang": "Python",
+        "description": "Scalable JAX/Flax pretraining codebase for xLSTM 7B across multi-node GPU clusters."
+      },
+      {
+        "name": "NX-AI/mlstm_kernels",
+        "url": "https://github.com/NX-AI/mlstm_kernels",
+        "stars": "290+",
+        "lang": "Triton / Pallas",
+        "description": "Tiled Flash Linear Attention (TFLA) Triton and Pallas kernels for xLSTM and mLSTM."
+      },
+      {
+        "name": "pdearena/pdearena",
+        "url": "https://github.com/pdearena/pdearena",
+        "stars": "370+",
+        "lang": "Python",
+        "description": "Neural PDE solver benchmark and PDE-Refiner implementation (NeurIPS 2023 Spotlight)."
+      },
+      {
+        "name": "phlippe/UvA_Summaries",
+        "url": "https://github.com/phlippe/UvA_Summaries",
+        "stars": "200",
+        "lang": "TeX",
+        "description": "Comprehensive LaTeX summaries for nine UvA MSc Artificial Intelligence courses."
+      },
+      {
+        "name": "phlippe/ENCO",
+        "url": "https://github.com/phlippe/ENCO",
+        "stars": "92",
+        "lang": "Python",
+        "description": "Official PyTorch implementation of ENCO (ICLR 2022) for neural causal discovery."
+      },
+      {
+        "name": "phlippe/CITRIS",
+        "url": "https://github.com/phlippe/CITRIS",
+        "stars": "65",
+        "lang": "Python",
+        "description": "Official implementation of CITRIS (ICML 2022) and iCITRIS (ICLR 2023)."
+      },
+      {
+        "name": "phlippe/CategoricalNF",
+        "url": "https://github.com/phlippe/CategoricalNF",
+        "stars": "58",
+        "lang": "Python",
+        "description": "Official code for Categorical Normalizing Flows and GraphCNF (ICLR 2021)."
+      },
+      {
+        "name": "phlippe/jax_trainer",
+        "url": "https://github.com/phlippe/jax_trainer",
+        "stars": "45",
+        "lang": "Python",
+        "description": "Lightning-inspired training API and modular templates for JAX and Flax."
+      },
+      {
+        "name": "phlippe/BISCUIT",
+        "url": "https://github.com/phlippe/BISCUIT",
+        "stars": "41",
+        "lang": "Python",
+        "description": "Official implementation and demo of BISCUIT (UAI 2023 Spotlight)."
+      },
+      {
+        "name": "phlippe/phd_thesis_latex_public",
+        "url": "https://github.com/phlippe/phd_thesis_latex_public",
+        "stars": "4",
+        "lang": "TeX",
+        "description": "Full LaTeX source files and figure scripts for my 2025 PhD dissertation."
+      }
+    ],
+    "essay": {
+      "title": "Normalizing Flows on Categorical Data",
+      "subtitle": "A brief introduction to Categorical Normalizing Flows and GraphCNF",
+      "date": "Jan 23, 2021",
+      "read_time": "7 min read",
+      "url": "{{REL:essay}}",
+      "image": "post_categorical_nf.webp",
+      "summary": "Explains why standard continuous normalizing flows struggle on discrete categories, how factorized variational encoding resolves this, and how GraphCNF extends the idea to permutation-invariant molecule generation."
+    }
+  },
+  "talks": [
+    {
+      "id": "fomo-2027",
+      "title": "Invited Speaker, ELLIS FoMo Winter School 2027",
+      "date": "Mar 9–12, 2027",
+      "iso_end": "2027-03-12",
+      "year": 2027,
+      "event": "ELLIS FoMo Winter School 2027",
+      "location": "Rosarium, Amsterdam",
+      "tag": "Upcoming",
+      "summary": "Announced invited speaker for the 2027 ELLIS Winter School on Foundation Models in Amsterdam.",
+      "selected": true,
+      "has_video": false,
+      "has_slides": false,
+      "image": "talk_fomo_2027.webp",
+      "links": [
+        {
+          "label": "Event",
+          "url": "https://elias-ai.eu/event/ellis-elias-elliot-foundation-models-fomo-winter-school/"
+        },
+        {
+          "label": "Announcement",
+          "url": "https://elias-ai.eu/news/"
+        }
+      ]
+    },
+    {
+      "id": "neurips-2025-gemini-qa",
+      "title": "Gemini Q&A: Gemini & Nano Banana",
+      "date": "Dec 2025",
+      "iso_end": "2025-12-10",
+      "year": 2025,
+      "event": "NeurIPS 2025 · Google booth",
+      "location": "San Diego, USA",
+      "tag": "Q&A",
+      "summary": "Live Q&A session on Gemini and Nano Banana at the Google booth during NeurIPS 2025.",
+      "selected": false,
+      "has_video": false,
+      "has_slides": false,
+      "image": "",
+      "links": [
+        {
+          "label": "Post",
+          "url": "https://x.com/phillip_lippe"
+        }
+      ]
+    },
+    {
+      "id": "superhuman-nano-banana-2025",
+      "title": "Nano Banana Breakthrough: The Future of AI Images",
+      "date": "Sep 2025",
+      "iso_end": "2025-09-15",
+      "year": 2025,
+      "event": "Superhuman AI Podcast (with Naina Raisinghani, hosted by Zain Kahn) · 44:54",
+      "location": "Podcast",
+      "tag": "Podcast",
+      "summary": "Conversation on building Nano Banana and native multimodal image generation and editing.",
+      "selected": true,
+      "has_video": true,
+      "has_slides": false,
+      "image": "talk_superhuman_podcast.webp",
+      "links": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/watch?v=qrSaLCI9A3U"
+        },
+        {
+          "label": "X post",
+          "url": "https://x.com/phillip_lippe"
+        }
+      ]
+    },
+    {
+      "id": "causal-representation-learning-across-multiple-environments",
+      "title": "Causal Representation Learning across Multiple Environments",
+      "date": "Dec 4, 2024",
+      "iso_end": "2024-12-04",
+      "year": 2024,
+      "event": "ELLIS Causality Meetup",
+      "location": "Lab 42, Amsterdam",
+      "tag": "Invited",
+      "summary": "Overview of our work on generalizing causal representation learning across multiple environments and causal models.",
+      "selected": true,
+      "has_video": false,
+      "has_slides": true,
+      "image": "talk_causal_representation_learning_across_multiple_environments.webp",
+      "links": [
+        {
+          "label": "Slides",
+          "url": "/media/ELLIS_CausalityMeetup_2024_12_04.pdf"
+        },
+        {
+          "label": "Paper",
+          "url": "https://proceedings.mlr.press/v236/talon24a.html"
+        }
+      ]
+    },
+    {
+      "id": "training-llms-at-scale",
+      "title": "Training LLMs at Scale",
+      "date": "Jul 1, 2024",
+      "iso_end": "2024-07-01",
+      "year": 2024,
+      "event": "ESSIR 2024 · 15th European Summer School on Information Retrieval",
+      "location": "Lab 42, Amsterdam",
+      "tag": "Lecture",
+      "summary": "Lecture covering distributed parallelism strategies, memory optimization, and practical recipes for training large language models.",
+      "selected": true,
+      "has_video": false,
+      "has_slides": true,
+      "image": "talk_training_llms_at_scale.webp",
+      "links": [
+        {
+          "label": "Slides",
+          "url": "/media/ESSIR_2024_07_01.pdf"
+        },
+        {
+          "label": "Notebooks",
+          "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/scaling/JAX/overview.html"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/phlippe/uvadlc_notebooks/tree/master/docs/tutorial_notebooks/scaling/JAX"
+        }
+      ]
+    },
+    {
+      "id": "an-introduction-to-jax",
+      "title": "An Introduction to JAX",
+      "date": "Jun 11, 2024",
+      "iso_end": "2024-06-11",
+      "year": 2024,
+      "event": "Springer Nature, Knowledge Cafe",
+      "location": "Virtual",
+      "tag": "Invited",
+      "summary": "Introductory talk on functional deep learning, composable transformations, and model training with JAX and Flax.",
+      "selected": false,
+      "has_video": false,
+      "has_slides": true,
+      "image": "talk_an_introduction_to_jax.webp",
+      "links": [
+        {
+          "label": "Slides",
+          "url": "/media/Knowledge_Cafe_Intro_to_JAX_2024_06_11.pdf"
+        },
+        {
+          "label": "Tutorial",
+          "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/JAX/tutorial2/Introduction_to_JAX.html"
+        }
+      ]
+    },
+    {
+      "id": "ocis-biscuit-causal-representation-learning-from-binary-interactions",
+      "title": "OCIS: BISCUIT — Causal Representation Learning from Binary Interactions",
+      "date": "Mar 19, 2024",
+      "iso_end": "2024-03-19",
+      "year": 2024,
+      "event": "Online Causal Inference Seminar (OCIS)",
+      "location": "Virtual",
+      "tag": "Invited",
+      "summary": "Seminar presenting BISCUIT for causal representation learning in realistic temporal interactive environments.",
+      "selected": true,
+      "has_video": true,
+      "has_slides": true,
+      "image": "talk_ocis_biscuit_causal_representation_learning_from_binary_interactions.webp",
+      "links": [
+        {
+          "label": "Slides",
+          "url": "/media/OCIS_BISCUIT_2024_03_19.pdf"
+        },
+        {
+          "label": "Video",
+          "url": "https://www.youtube.com/watch?v=vPpfExqOdCE"
+        },
+        {
+          "label": "Project",
+          "url": "https://phlippe.github.io/BISCUIT/"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2306.09643"
+        }
+      ]
+    },
+    {
+      "id": "training-models-at-scale",
+      "title": "Training Models at Scale",
+      "date": "Mar 11, 2024",
+      "iso_end": "2024-03-11",
+      "year": 2024,
+      "event": "The Deep Thinking Hour, University of Amsterdam",
+      "location": "University of Amsterdam",
+      "tag": "Tutorial",
+      "summary": "Tutorial on data, FSDP, pipeline, tensor, and 3D parallelism for scaling neural networks across devices.",
+      "selected": true,
+      "has_video": false,
+      "has_slides": true,
+      "image": "talk_training_models_at_scale.webp",
+      "links": [
+        {
+          "label": "Slides",
+          "url": "https://docs.google.com/presentation/d/1gDxbnjB8C9IN5dw-vMZA6WKswdC13eA3Z6ZTCZxfEvc/edit?usp=sharing"
+        },
+        {
+          "label": "Notebooks",
+          "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/scaling/JAX/overview.html"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/phlippe/uvadlc_notebooks/tree/master/docs/tutorial_notebooks/scaling/JAX"
+        }
+      ]
+    },
+    {
+      "id": "care-biscuit-causal-representation-learning-from-binary-interactions",
+      "title": "CARE: BISCUIT — Causal Representation Learning from Binary Interactions",
+      "date": "Feb 22, 2024",
+      "iso_end": "2024-02-22",
+      "year": 2024,
+      "event": "CARE Talk Series, Valence Labs",
+      "location": "Virtual",
+      "tag": "Invited",
+      "summary": "Invited talk on identifying causal variables from unknown binary agent-environment interactions in BISCUIT.",
+      "selected": false,
+      "has_video": true,
+      "has_slides": true,
+      "image": "talk_care_biscuit_causal_representation_learning_from_binary_interactions.webp",
+      "links": [
+        {
+          "label": "Slides",
+          "url": "/media/CARE_Series_BISCUIT_2024_02_22.pdf"
+        },
+        {
+          "label": "Video",
+          "url": "https://www.youtube.com/watch?v=dTxD4V89ozg"
+        },
+        {
+          "label": "Project",
+          "url": "https://phlippe.github.io/BISCUIT/"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2306.09643"
+        }
+      ]
+    },
+    {
+      "id": "on-practical-challenges-of-scaling-causal-representation-learning",
+      "title": "On Practical Challenges of Scaling Causal Representation Learning",
+      "date": "Feb 9–16, 2024",
+      "iso_end": "2024-02-16",
+      "year": 2024,
+      "event": "Bellairs Workshop on Causality",
+      "location": "Bellairs Research Institute, Barbados",
+      "tag": "Invited",
+      "summary": "Overview of open challenges and practical approaches for scaling causal representation learning to real-world settings.",
+      "selected": true,
+      "has_video": false,
+      "has_slides": true,
+      "image": "talk_on_practical_challenges_of_scaling_causal_representation_learning.webp",
+      "links": [
+        {
+          "label": "Slides",
+          "url": "https://drive.google.com/file/d/1xPeWxF3qBGnmUKo-seaqPUx0NXvBqiJB/view?usp=share_link"
+        },
+        {
+          "label": "Project",
+          "url": "https://phlippe.github.io/BISCUIT/"
+        }
+      ]
+    },
+    {
+      "id": "ai4science-talks-pde-refiner-achieving-accurate-long-rollouts-with-neural-pde-solvers",
+      "title": "AI4Science Talks: PDE-Refiner — Achieving Accurate Long Rollouts with Neural PDE Solvers",
+      "date": "Aug 28, 2023",
+      "iso_end": "2023-08-28",
+      "year": 2023,
+      "event": "AI4Science Talk Series (University of Stuttgart & NEC Labs Europe)",
+      "location": "Virtual",
+      "tag": "Invited",
+      "summary": "Invited talk on iterative diffusion-inspired refinement for stable long-horizon neural PDE simulations.",
+      "selected": false,
+      "has_video": false,
+      "has_slides": true,
+      "image": "talk_ai4science_talks_pde_refiner_achieving_accurate_long_rollouts_with_neural_pde_solvers.webp",
+      "links": [
+        {
+          "label": "Slides",
+          "url": "/media/PDERefiner_ReadingGroup_2023_08_28.pdf"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2308.05732"
+        }
+      ]
+    },
+    {
+      "id": "uai-spotlight-talk-biscuit-causal-representation-learning-from-binary-interactions",
+      "title": "UAI Spotlight: BISCUIT — Causal Representation Learning from Binary Interactions",
+      "date": "Aug 3, 2023",
+      "iso_end": "2023-08-03",
+      "year": 2023,
+      "event": "Conference on Uncertainty in Artificial Intelligence (UAI 2023)",
+      "location": "Pittsburgh, USA",
+      "tag": "Spotlight",
+      "summary": "Spotlight presentation introducing BISCUIT for causal representation learning from low-level actions.",
+      "selected": false,
+      "has_video": true,
+      "has_slides": true,
+      "image": "talk_uai_spotlight_talk_biscuit_causal_representation_learning_from_binary_interactions.webp",
+      "links": [
+        {
+          "label": "Slides",
+          "url": "/media/BISCUIT_Spotlight_Slides.pdf"
+        },
+        {
+          "label": "Video",
+          "url": "https://www.youtube.com/watch?v=QGKc1R5cLjg"
+        },
+        {
+          "label": "Poster",
+          "url": "/media/BISCUIT_UAI_Poster.pdf"
+        },
+        {
+          "label": "Paper",
+          "url": "https://proceedings.mlr.press/v216/lippe23a.html"
+        },
+        {
+          "label": "Project",
+          "url": "https://phlippe.github.io/BISCUIT/"
+        }
+      ]
+    },
+    {
+      "id": "icml-f4lcd-contributed-talk-modeling-accurate-long-rollouts-with-neural-pde-solvers",
+      "title": "ICML F4LCD Oral: Modeling Accurate Long Rollouts with Neural PDE Solvers",
+      "date": "Jul 28, 2023",
+      "iso_end": "2023-07-28",
+      "year": 2023,
+      "event": "ICML 2023 Workshop on New Frontiers in Learning, Control, and Dynamical Systems",
+      "location": "Honolulu, USA",
+      "tag": "Oral",
+      "summary": "Oral workshop presentation on frequency-error accumulation and multi-step refinement in neural PDE solvers.",
+      "selected": false,
+      "has_video": true,
+      "has_slides": true,
+      "image": "talk_icml_f4lcd_contributed_talk_modeling_accurate_long_rollouts_with_neural_pde_solvers.webp",
+      "links": [
+        {
+          "label": "Slides",
+          "url": "/media/PDERefiner_Slides.pdf"
+        },
+        {
+          "label": "Video",
+          "url": "https://www.youtube.com/watch?v=N4IGE6pH7v8"
+        },
+        {
+          "label": "Poster",
+          "url": "/media/PDERefiner_F4LCD_Poster.pdf"
+        },
+        {
+          "label": "Paper",
+          "url": "https://openreview.net/pdf?id=EGTY6V76b3"
+        }
+      ]
+    },
+    {
+      "id": "life-as-a-phd-student",
+      "title": "Life as a PhD Student",
+      "date": "Jun 12, 2023",
+      "iso_end": "2023-06-12",
+      "year": 2023,
+      "event": "UvA VIA — Life After Graduation",
+      "location": "Science Park, Amsterdam",
+      "tag": "Panel",
+      "summary": "Shared perspectives on pursuing an AI PhD at the University of Amsterdam and collaborating with industry labs.",
+      "selected": false,
+      "has_video": false,
+      "has_slides": true,
+      "image": "talk_life_as_a_phd_student.webp",
+      "links": [
+        {
+          "label": "Slides",
+          "url": "/media/UvA_via_Life_as_PhD_2023_06_12.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kaust-rising-stars-in-ai-causal-representation-learning",
+      "title": "KAUST Rising Stars in AI: Causal Representation Learning",
+      "date": "Feb 19–21, 2023",
+      "iso_end": "2023-02-21",
+      "year": 2023,
+      "event": "Rising Stars in AI Symposium 2023",
+      "location": "KAUST, Saudi Arabia",
+      "tag": "Invited",
+      "summary": "Invited symposium talk covering CITRIS, iCITRIS, and weakly supervised causal representation learning.",
+      "selected": true,
+      "has_video": false,
+      "has_slides": true,
+      "image": "talk_kaust_rising_stars_in_ai_causal_representation_learning.webp",
+      "links": [
+        {
+          "label": "Slides",
+          "url": "/media/KAUST_Rising_Stars_CRL.pdf"
+        },
+        {
+          "label": "CITRIS",
+          "url": "https://proceedings.mlr.press/v162/lippe22a.html"
+        },
+        {
+          "label": "iCITRIS",
+          "url": "https://arxiv.org/abs/2206.06169"
+        }
+      ]
+    },
+    {
+      "id": "uva-masters-week-ai-alumnus-talk",
+      "title": "UvA Master's Week: AI Alumnus Talk",
+      "date": "Feb 13, 2023",
+      "iso_end": "2023-02-13",
+      "year": 2023,
+      "event": "UvA Master's Week — Artificial Intelligence",
+      "location": "Virtual",
+      "tag": "Alumnus",
+      "summary": "Alumnus overview of the UvA MSc Artificial Intelligence curriculum, research labs, and thesis opportunities.",
+      "selected": false,
+      "has_video": false,
+      "has_slides": true,
+      "image": "talk_uva_masters_week_ai_alumnus_talk.webp",
+      "links": [
+        {
+          "label": "Slides",
+          "url": "/media/Master_AI_Overview_Lippe_2023_02_13.pdf"
+        }
+      ]
+    },
+    {
+      "id": "trends-in-ai-panel-discussion",
+      "title": "Trends in AI: Panel Discussion",
+      "date": "Jan 13, 2023",
+      "iso_end": "2023-01-13",
+      "year": 2023,
+      "event": "Trends in AI, Zeta-Alpha",
+      "location": "Lab 42, Amsterdam",
+      "tag": "Panel",
+      "summary": "Panel discussion reviewing major AI breakthroughs and predictions for 2023.",
+      "selected": false,
+      "has_video": false,
+      "has_slides": false,
+      "image": "talk_trends_in_ai_panel_discussion.webp",
+      "links": [
+        {
+          "label": "Recap",
+          "url": "https://www.zeta-alpha.com/post/trends-in-ai-january-predictions-for-2023"
+        }
+      ]
+    },
+    {
+      "id": "gde-machine-learning-with-jax-and-flax",
+      "title": "GDE: Machine Learning with JAX and Flax",
+      "date": "Dec 6, 2022",
+      "iso_end": "2022-12-06",
+      "year": 2022,
+      "event": "Google Developer Student Club, University of Augsburg",
+      "location": "Virtual",
+      "tag": "Invited",
+      "summary": "Hands-on introduction to JAX, Flax, and functional deep learning for students and practitioners.",
+      "selected": false,
+      "has_video": false,
+      "has_slides": true,
+      "image": "talk_an_introduction_to_jax.webp",
+      "links": [
+        {
+          "label": "Slides",
+          "url": "/media/GDE_Talk_Intro_to_JAX_Flax_2022_12_06.pdf"
+        },
+        {
+          "label": "Tutorial",
+          "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/JAX/tutorial2/Introduction_to_JAX.html"
+        }
+      ]
+    },
+    {
+      "id": "icai-meetup-citris-causal-identifiability-from-temporal-intervened-sequences",
+      "title": "ICAI Meetup: CITRIS — Causal Identifiability from Temporal Intervened Sequences",
+      "date": "Oct 6, 2022",
+      "iso_end": "2022-10-06",
+      "year": 2022,
+      "event": "ICAI: The Labs Meetup",
+      "location": "Virtual",
+      "tag": "Talk",
+      "summary": "Short introduction to causal representation learning and our ICML 2022 work CITRIS.",
+      "selected": false,
+      "has_video": false,
+      "has_slides": true,
+      "image": "talk_icai_meetup_citris_causal_identifiability_from_temporal_intervened_sequences.webp",
+      "links": [
+        {
+          "label": "Slides",
+          "url": "/media/ICAI_Meetup_CRL_2022_10_06.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ci-working-group-learning-causal-variables-from-temporal-observations",
+      "title": "CI Working Group: Learning Causal Variables from Temporal Observations",
+      "date": "Oct 4, 2022",
+      "iso_end": "2022-10-04",
+      "year": 2022,
+      "event": "Causal Incentives Working Group",
+      "location": "Virtual",
+      "tag": "Invited",
+      "summary": "Overview of causal representation learning from temporal data and connections to causal incentive analysis in AI safety.",
+      "selected": false,
+      "has_video": false,
+      "has_slides": true,
+      "image": "talk_ci_working_group_learning_causal_variables_from_temporal_observations.webp",
+      "links": [
+        {
+          "label": "Slides",
+          "url": "/media/CID_CRL_Invited_Talk.pdf"
+        }
+      ]
+    },
+    {
+      "id": "uva-master-ai-alumnus-talk",
+      "title": "UvA Master AI: Alumnus Talk",
+      "date": "Sep 1, 2022",
+      "iso_end": "2022-09-01",
+      "year": 2022,
+      "event": "Master AI Introduction Day, University of Amsterdam",
+      "location": "Science Park, Amsterdam",
+      "tag": "Alumnus",
+      "summary": "Shared experiences and study tips from the UvA MSc AI program with the incoming 2022–2024 cohort.",
+      "selected": false,
+      "has_video": false,
+      "has_slides": true,
+      "image": "talk_uva_master_ai_alumnus_talk.webp",
+      "links": [
+        {
+          "label": "Slides",
+          "url": "/media/Master_AI_Introduction_Lippe.pdf"
+        }
+      ]
+    },
+    {
+      "id": "uai-invited-talk-learning-causal-variables-from-temporal-sequences-with-interventions",
+      "title": "UAI Invited Talk: Learning Causal Variables from Temporal Sequences with Interventions",
+      "date": "Aug 5, 2022",
+      "iso_end": "2022-08-05",
+      "year": 2022,
+      "event": "First Workshop on Causal Representation Learning at UAI 2022",
+      "location": "Eindhoven, Netherlands",
+      "tag": "Invited",
+      "summary": "Invited talk presenting our vision and identifiability results for temporal causal representation learning.",
+      "selected": true,
+      "has_video": false,
+      "has_slides": true,
+      "image": "talk_uai_invited_talk_learning_causal_variables_from_temporal_sequences_with_interventions.webp",
+      "links": [
+        {
+          "label": "Slides",
+          "url": "/media/UAI2022_CRL_Invited_Talk.pdf"
+        },
+        {
+          "label": "CITRIS",
+          "url": "https://proceedings.mlr.press/v162/lippe22a.html"
+        },
+        {
+          "label": "iCITRIS",
+          "url": "https://arxiv.org/abs/2206.06169"
+        }
+      ]
+    },
+    {
+      "id": "icml-spotlight-citris-causal-identifiability-from-temporal-intervened-sequences",
+      "title": "ICML Spotlight: CITRIS — Causal Identifiability from Temporal Intervened Sequences",
+      "date": "Jul 20, 2022",
+      "iso_end": "2022-07-20",
+      "year": 2022,
+      "event": "International Conference on Machine Learning (ICML 2022)",
+      "location": "Baltimore, USA",
+      "tag": "Spotlight",
+      "summary": "Spotlight presentation of CITRIS for identifying multidimensional causal factors from intervened videos.",
+      "selected": true,
+      "has_video": true,
+      "has_slides": true,
+      "image": "talk_icml_spotlight_citris_causal_identifiability_from_temporal_intervened_sequences.webp",
+      "links": [
+        {
+          "label": "Slides",
+          "url": "/media/CITRIS_Slides.pdf"
+        },
+        {
+          "label": "Video",
+          "url": "https://slideslive.com/38984108"
+        },
+        {
+          "label": "Paper",
+          "url": "https://proceedings.mlr.press/v162/lippe22a.html"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/phlippe/CITRIS"
+        }
+      ]
+    },
+    {
+      "id": "sigir-contributed-talk-simultaneously-improving-utility-and-user-experience-in-task-oriented-dialogue-systems",
+      "title": "SIGIR Contributed Talk: Improving Utility and User Experience in Task-Oriented Dialogue",
+      "date": "Jul 15, 2022",
+      "iso_end": "2022-07-15",
+      "year": 2022,
+      "event": "SIGIR 2022 Workshop on eCommerce",
+      "location": "SIGIR 2022 (hybrid)",
+      "tag": "Contributed",
+      "summary": "Contributed presentation on prototype-guided paraphrasing for diverse task-oriented dialogue responses.",
+      "selected": false,
+      "has_video": false,
+      "has_slides": true,
+      "image": "talk_sigir_contributed_talk_simultaneously_improving_utility_and_user_experience_in_task_oriented_dialogue_systems.webp",
+      "links": [
+        {
+          "label": "Slides",
+          "url": "/media/SIGIReCOM_Dialog_Slides.pdf"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2008.03391"
+        }
+      ]
+    },
+    {
+      "id": "icai-meetup-enco-efficient-neural-causal-discovery",
+      "title": "ICAI Meetup: ENCO — Efficient Neural Causal Discovery",
+      "date": "Sep 16, 2021",
+      "iso_end": "2021-09-16",
+      "year": 2021,
+      "event": "ICAI: The Labs Meetup",
+      "location": "Virtual",
+      "tag": "Talk",
+      "summary": "Short introduction to neural causal discovery and our ICLR 2022 method ENCO.",
+      "selected": false,
+      "has_video": false,
+      "has_slides": true,
+      "image": "talk_icai_meetup_citris_causal_identifiability_from_temporal_intervened_sequences.webp",
+      "links": [
+        {
+          "label": "Slides",
+          "url": "/media/ENCO_Slides.pdf"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2107.10483"
+        }
+      ]
+    },
+    {
+      "id": "causaluai-contributed-talk-efficient-neural-causal-discovery-without-acyclicity-constraints",
+      "title": "CausalUAI Oral: Efficient Neural Causal Discovery without Acyclicity Constraints",
+      "date": "Jul 30, 2021",
+      "iso_end": "2021-07-30",
+      "year": 2021,
+      "event": "8th Causal Inference Workshop at UAI 2021",
+      "location": "Virtual",
+      "tag": "Oral",
+      "summary": "Contributed oral presentation of ENCO for scalable causal structure learning from observational and interventional data.",
+      "selected": false,
+      "has_video": true,
+      "has_slides": true,
+      "image": "talk_causaluai_contributed_talk_efficient_neural_causal_discovery_without_acyclicity_constraints.webp",
+      "links": [
+        {
+          "label": "Slides",
+          "url": "/media/ENCO_Slides.pdf"
+        },
+        {
+          "label": "Video",
+          "url": "https://www.youtube.com/watch?v=ro_5FqiS5qU"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/phlippe/ENCO"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2107.10483"
+        }
+      ]
+    },
+    {
+      "id": "contributed-talk-hateful-memes-challenge-winning-solutions",
+      "title": "NeurIPS Workshop Talk: Hateful Memes Challenge — Winning Solutions",
+      "date": "Dec 11, 2020",
+      "iso_end": "2020-12-11",
+      "year": 2020,
+      "event": "NeurIPS 2020 Competition Workshop on Hateful Memes Detection",
+      "location": "Virtual",
+      "tag": "Contributed",
+      "summary": "Presentation of our 4th-place multimodal framework for Facebook AI's Hateful Memes Challenge.",
+      "selected": false,
+      "has_video": false,
+      "has_slides": true,
+      "image": "talk_contributed_talk_hateful_memes_challenge_winning_solutions.webp",
+      "links": [
+        {
+          "label": "Slides",
+          "url": "/media/HatefulMemes_NeurIPS2020.pdf"
+        },
+        {
+          "label": "Solution Paper",
+          "url": "https://arxiv.org/abs/2012.12871"
+        },
+        {
+          "label": "Report",
+          "url": "https://proceedings.mlr.press/v133/kiela21a.html"
+        }
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "id": "gdm-staff",
+      "role": "Staff Research Scientist",
+      "org": "Google DeepMind",
+      "org_url": "https://deepmind.google/",
+      "location": "Mountain View, CA, USA",
+      "dates": "Jan 2025 – Present",
+      "sub_meta": "Senior RS: Jan 2025 – Apr 2026 · Staff RS: May 2026 – Present",
+      "logo": "logo_deepmind.webp",
+      "earlier": false,
+      "home_summary": "Core Gemini team: post-training, RL, coding agents, and multimodality.",
+      "summary": "Core Gemini team, working on Gemini post-training, model behavior, RL, coding agents, and multimodality.",
+      "bullets": [
+        "Core contributor to Gemini 4, Gemini 3, Nano Banana (NB, NB Pro, NB 2), and Veo.",
+        "Drove a research effort bringing Imagen 4 (Ultra v2) back to tied #1 on LMArena / Arena.ai (Jul 2025).",
+        "Contributor to Gemini 2.5 (technical report) and Gemini 2.0 Flash native image generation."
+      ]
+    },
+    {
+      "id": "nxai",
+      "role": "Senior Research Scientist",
+      "org": "NXAI",
+      "org_url": "https://www.nx-ai.com/",
+      "location": "Linz, Austria & Amsterdam, Netherlands",
+      "dates": "Sep 2024 – Dec 2024",
+      "sub_meta": "",
+      "logo": "logo_nxai.webp",
+      "earlier": false,
+      "home_summary": "Scaled xLSTM to 7B in JAX across 256 H100s; Pallas and Triton kernels.",
+      "summary": "LLM team, working on large-scale pretraining and scaling the xLSTM architecture.",
+      "bullets": [
+        "Designed a scalable JAX training codebase (xlstm-jax) across 256 H100 GPUs, scaling up to 70B models.",
+        "Researched the xLSTM architecture at 7B scale as a Transformer alternative (ICML 2025).",
+        "Wrote and optimized Pallas and Triton kernels on H100 GPUs (mlstm_kernels, NeurIPS 2025)."
+      ]
+    },
+    {
+      "id": "uva-phd",
+      "role": "ELLIS PhD Researcher",
+      "org": "University of Amsterdam (QUVA Lab)",
+      "org_url": "https://ivi.fnwi.uva.nl/quva/",
+      "location": "Amsterdam, Netherlands",
+      "dates": "Sep 2020 – Aug 2024",
+      "sub_meta": "",
+      "logo": "logo_uva.webp",
+      "earlier": false,
+      "home_summary": "PhD cum laude on causal representation learning and neural PDE solvers.",
+      "summary": "PhD in AI (cum laude, Feb 2025; 2026 ELLIS PhD Award) in the QUVA Lab, supervised by Efstratios Gavves and Yuki M. Asano, co-supervised by Taco Cohen and Sara Magliacane. Researched causal discovery, causal representation learning, and neural PDE solvers; created the UvA Deep Learning Tutorials.",
+      "bullets": []
+    },
+    {
+      "id": "gdm-intern",
+      "role": "Student Researcher (Intern)",
+      "org": "Google DeepMind",
+      "org_url": "https://deepmind.google/",
+      "location": "Amsterdam, Netherlands",
+      "dates": "Aug 2023 – Nov 2023",
+      "sub_meta": "",
+      "logo": "logo_deepmind.webp",
+      "earlier": false,
+      "home_summary": "Generative multimodal pretraining on VLMs up to 4B parameters across 512 devices.",
+      "summary": "Supervised by Mostafa Dehghani. Focused on generative multimodal pretraining for interleaved text-image sequences.",
+      "bullets": [
+        "Designed a generative pretraining objective for interleaved image-text datasets.",
+        "Trained multimodal VLMs up to 4B parameters parallelized across 512 devices with tensor and data parallelism.",
+        "Investigated scaling laws and evaluation suites; research continued in the Gemini project."
+      ]
+    },
+    {
+      "id": "msr-intern",
+      "role": "Research Intern",
+      "org": "Microsoft Research AI4Science",
+      "org_url": "https://www.microsoft.com/en-us/research/lab/ai-for-science/",
+      "location": "Amsterdam, Netherlands",
+      "dates": "Mar 2023 – May 2023",
+      "sub_meta": "",
+      "logo": "logo_microsoft.webp",
+      "earlier": false,
+      "home_summary": "Developed PDE-Refiner for long-horizon neural PDE rollouts (NeurIPS 2023).",
+      "summary": "Supervised by Johannes Brandstetter in the AI4Science lab, improving neural surrogates for chaotic physical simulations.",
+      "bullets": [
+        "Analyzed frequency-error failure modes of autoregressive neural PDE solvers over long rollouts.",
+        "Developed PDE-Refiner, a diffusion-inspired refinement method published at NeurIPS 2023 (Spotlight)."
+      ]
+    },
+    {
+      "id": "uva-airlab",
+      "role": "Student Research Assistant",
+      "org": "University of Amsterdam (AIRLab) & Ahold Delhaize",
+      "org_url": "https://irlab.science.uva.nl/",
+      "location": "Amsterdam & Zaandam, Netherlands",
+      "dates": "Jul 2019 – Dec 2019",
+      "sub_meta": "",
+      "logo": "logo_uva.webp",
+      "earlier": true,
+      "home_summary": "",
+      "summary": "Researched diverse response generation in task-oriented dialogue systems, supervised by Pengjie Ren, culminating in our SIGIR 2022 eCom paper.",
+      "bullets": []
+    },
+    {
+      "id": "vu-lean",
+      "role": "Student Research Assistant",
+      "org": "Vrije Universiteit Amsterdam",
+      "org_url": "https://lean-forward.github.io/",
+      "location": "Amsterdam, Netherlands",
+      "dates": "Nov 2018 – Jun 2019",
+      "sub_meta": "",
+      "logo": "logo_vu.webp",
+      "earlier": true,
+      "home_summary": "",
+      "summary": "Developed a higher-order to first-order hammer for the Lean theorem prover in the Lean Forward project, supervised by Jasmin Christian Blanchette and Robert Y. Lewis.",
+      "bullets": []
+    },
+    {
+      "id": "mbrdna",
+      "role": "Student Intern",
+      "org": "Mercedes-Benz R&D North America (MBRDNA)",
+      "org_url": "https://mbrdna.com/",
+      "location": "Sunnyvale, CA, USA",
+      "dates": "May 2017 – Aug 2017",
+      "sub_meta": "",
+      "logo": "logo_mbrdna.webp",
+      "earlier": true,
+      "home_summary": "",
+      "summary": "Interned in Trajectory Planning (Autonomous Driving), researching GAN-based video prediction for traffic scenes and agent intentions, supervised by Yan Meng.",
+      "bullets": []
+    },
+    {
+      "id": "daimler",
+      "role": "Cooperative Student / Student Intern",
+      "org": "Daimler AG, Mercedes-Benz",
+      "org_url": "",
+      "location": "Stuttgart, Germany",
+      "dates": "Dec 2016 – Sep 2018",
+      "sub_meta": "",
+      "logo": "logo_daimler.webp",
+      "earlier": true,
+      "home_summary": "",
+      "summary": "Worked in Image Understanding (Autonomous Driving) on hierarchical multi-label object detection and segmentation of rare traffic classes, supervised by Björn Fröhlich and Jonas Uhrig. Completed BSc thesis there.",
+      "bullets": []
+    }
+  ],
+  "education": [
+    {
+      "degree": "PhD in Artificial Intelligence, 2025",
+      "institution": "University of Amsterdam",
+      "meta": "cum laude · QUVA Lab · ELLIS PhD",
+      "detail": "Dissertation: Learning Causal Representations in Spatio-Temporal Systems. Supervised by Efstratios Gavves, Yuki M. Asano, Taco Cohen, and Sara Magliacane.",
+      "links": [
+        {
+          "label": "Dissertation",
+          "url": "https://dare.uva.nl/search?identifier=be0b7c8f-8e7e-40a7-8eee-13c3ea53ffce"
+        },
+        {
+          "label": "PDF",
+          "url": "https://pure.uva.nl/ws/files/220599249/Thesis.pdf"
+        },
+        {
+          "label": "LaTeX",
+          "url": "https://github.com/phlippe/phd_thesis_latex_public"
+        }
+      ]
+    },
+    {
+      "degree": "MSc in Artificial Intelligence, 2020",
+      "institution": "University of Amsterdam",
+      "meta": "cum laude · GPA 9.5 / 10",
+      "detail": "Master thesis: Categorical Normalizing Flows via Continuous Transformations (published at ICLR 2021).",
+      "links": [
+        {
+          "label": "MSc Thesis PDF",
+          "url": "/media/Master_Thesis_Lippe.pdf"
+        }
+      ]
+    },
+    {
+      "degree": "BSc in Computer Science, 2018",
+      "institution": "DHBW Stuttgart",
+      "meta": "GPA 1.0 · Cooperative program with Mercedes-Benz R&D",
+      "detail": "Bachelor thesis: Hierarchical Multi-Label Object Detection of Rare Classes for Autonomous Driving.",
+      "links": [
+        {
+          "label": "BSc Thesis PDF",
+          "url": "/media/Bachelor_Thesis_Lippe.pdf"
+        }
+      ]
+    }
+  ],
+  "honors": [
+    {
+      "id": "ellis-phd-award-2026",
+      "year": "2026",
+      "title": "ELLIS PhD Award 2026",
+      "issuer": "ELLIS · One of three 2026 recipients",
+      "detail": "Recognized as one of three outstanding machine learning doctoral dissertations across Europe for Learning Causal Representations in Spatio-Temporal Systems.",
+      "url": "https://ellis.eu/news/the-ellis-phd-award-2026-recognizes-three-outstanding-dissertations-from-haifa-amsterdam-tuebingen",
+      "icon": "logo_ellis_icon.webp",
+      "banner": ""
+    },
+    {
+      "id": "uai-2023-top-reviewer",
+      "year": "2023",
+      "title": "Top Reviewer, UAI 2023",
+      "issuer": "Conference on Uncertainty in AI",
+      "detail": "Recognized among top reviewers for the 39th Conference on Uncertainty in Artificial Intelligence.",
+      "url": "https://auai.org/uai2023/",
+      "icon": "",
+      "banner": ""
+    },
+    {
+      "id": "ml-gde-2022",
+      "year": "2022",
+      "title": "Google Developer Expert, Machine Learning",
+      "issuer": "Google · Joined Aug 2022 (JAX & Flax)",
+      "detail": "Recognized for community tutorials, open-source notebooks, and technical talks on JAX and Flax.",
+      "url": "",
+      "icon": "",
+      "banner": ""
+    },
+    {
+      "id": "neurips-2020-memes",
+      "year": "2020",
+      "title": "4th Place, NeurIPS 2020 Hateful Memes Challenge",
+      "issuer": "Facebook AI / NeurIPS Competition Track",
+      "detail": "Placed 4th out of 3,100+ participants in multimodal hateful meme classification.",
+      "url": "https://arxiv.org/abs/2012.12871",
+      "icon": "",
+      "banner": ""
+    },
+    {
+      "id": "dhbw-best-undergrad-2018",
+      "year": "2018",
+      "title": "Best CS Undergraduate Student",
+      "issuer": "DHBW Stuttgart",
+      "detail": "Graduated first in Computer Science cohort with a 1.0 GPA.",
+      "url": "",
+      "icon": "",
+      "banner": ""
+    },
+    {
+      "id": "schueleruni-2013",
+      "year": "2013",
+      "title": "SchülerUni Scholarship (2012/13)",
+      "issuer": "Early university studies",
+      "detail": "Awarded scholarship to complete university-level courses during high school.",
+      "url": "",
+      "icon": "",
+      "banner": ""
+    }
+  ],
+  "teaching": {
+    "msc_courses": [
+      {
+        "title": "Deep Learning (MSc AI, UvA)",
+        "role": "Lecturer & TA · 2019/20, 2020/21, 2021/22, 2022/23",
+        "description": "Created and taught the UvA Deep Learning Jupyter tutorial series to 150+ students per year covering fundamentals, CNNs, Transformers, GNNs, and generative models.",
+        "links": [
+          {
+            "label": "Notebooks",
+            "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/"
+          },
+          {
+            "label": "Course website",
+            "url": "https://uvadlc.github.io/"
+          }
+        ]
+      },
+      {
+        "title": "Foundation Models (MSc AI, UvA)",
+        "role": "Lecturer & TA · 2023/24",
+        "description": "Delivered the lecture on Training Models at Scale covering distributed parallelism strategies and supervised student research projects.",
+        "links": []
+      },
+      {
+        "title": "Advanced Topics in Computational Semantics (MSc AI, UvA)",
+        "role": "Lecturer & TA · 2019/20, 2020/21, 2021/22, 2023/24",
+        "description": "Lectured on Transformer architectures and supervised student group research projects on NLP and large language models.",
+        "links": []
+      },
+      {
+        "title": "Natural Language Processing 1 (MSc AI, UvA)",
+        "role": "TA · 2019/20",
+        "description": "Taught practical sessions on sequence modeling, attention, machine translation, and summarization.",
+        "links": []
+      },
+      {
+        "title": "Fairness, Accountability, Confidentiality & Transparency in AI (MSc AI, UvA)",
+        "role": "TA · 2019/20",
+        "description": "Guided student paper reproductions and critical evaluations in trustworthy AI.",
+        "links": []
+      },
+      {
+        "title": "Information Retrieval 1 (MSc AI, UvA)",
+        "role": "TA · 2019/20",
+        "description": "Assisted with practicals on neural ranking, search engines, and conversational agents.",
+        "links": []
+      }
+    ],
+    "phd_courses": [
+      {
+        "title": "ELLIS European Summer School on Information Retrieval (ESSIR 2024)",
+        "role": "Lecturer · Jul 2024",
+        "description": "Lectured on Transformers, large language models, and practical distributed training at scale.",
+        "links": [
+          {
+            "label": "ESSIR 2024",
+            "url": "https://sites.google.com/view/2024essir"
+          },
+          {
+            "label": "Slides",
+            "url": "/media/ESSIR_2024_07_01.pdf"
+          }
+        ]
+      },
+      {
+        "title": "ASCI Computer Vision by Learning (PhD Course)",
+        "role": "Head TA · 2022",
+        "description": "Designed and taught five PhD practical notebooks covering Vision Transformers, group-equivariant CNNs, and self-supervised learning.",
+        "links": [
+          {
+            "label": "Practicals Repo",
+            "url": "https://github.com/phlippe/asci_cbl_practicals"
+          }
+        ]
+      }
+    ],
+    "supervision": [
+      "Angelos Nalmpantis — MSc AI thesis (Nov 2022 – Jun 2023)",
+      "Danilo de Goede — MSc AI thesis (Nov 2022 – Jun 2023)",
+      "Nadja Rutsch — MSc QUVA Intern (Jun – Oct 2021) & MSc AI thesis (Apr 2022 – Jan 2023)",
+      "Mátyás Schubert — MSc AI thesis (Nov 2021 – Nov 2022)",
+      "Frank Brongers — MSc AI thesis (Nov 2021 – Aug 2022)",
+      "Kaleigh Douglas — MSc AI thesis (Jan 2021 – Jan 2022)"
+    ]
+  },
+  "service": {
+    "organized": [
+      {
+        "label": "UAI 2025 (Workflow Chair)",
+        "url": "https://auai.org/uai2025/organizing_committee"
+      },
+      {
+        "label": "CORR Workshop @ CVPR 2024 (Co-organizer)",
+        "url": "https://corrworkshop.github.io"
+      }
+    ],
+    "reviewer": [
+      "ICML 2024",
+      "TMLR",
+      "NeurIPS 2023",
+      "UAI 2023 (Top Reviewer)",
+      "ICLR 2023",
+      "CLeaR 2023",
+      "Physics4ML 2023",
+      "TSRL4H 2023",
+      "NeurIPS 2022",
+      "ICLR 2022",
+      "CVPR 2022",
+      "CLeaR 2022",
+      "CRL@UAI 2022",
+      "CML4Impact 2022",
+      "CDS 2022",
+      "nCSI 2022",
+      "ICCV 2021",
+      "CausalUAI 2021",
+      "ECCV 2020"
+    ],
+    "volunteer": [
+      "ICML 2020",
+      "ICLR 2020"
+    ],
+    "presented": [
+      "NeurIPS 2023",
+      "UAI 2023",
+      "ICML 2023",
+      "ICLR 2023",
+      "UAI 2022",
+      "ICML 2022",
+      "ICLR 2022",
+      "ICLR 2021",
+      "NeurIPS 2020"
+    ]
+  },
+  "patents": [
+    {
+      "number": "US12469186B2",
+      "status": "Granted",
+      "date": "Nov 2025",
+      "title": "Systems and methods for generating multimodal data using a single-tower architecture",
+      "assignee": "Google DeepMind (GDM Holding LLC)",
+      "url": "https://patents.google.com/patent/US12469186B2/en"
+    },
+    {
+      "number": "US12149716B2",
+      "status": "Granted",
+      "date": "Nov 2024",
+      "title": "Contrastive object representation learning from temporal data",
+      "assignee": "Qualcomm Technologies, Inc.",
+      "url": "https://patents.google.com/patent/US12149716B2/en"
+    },
+    {
+      "number": "WO2026059894A1",
+      "status": "Application",
+      "date": "Mar 2026",
+      "title": "Environment-agnostic causal representation machine learning models",
+      "assignee": "Qualcomm Technologies, Inc.",
+      "url": "https://patents.google.com/patent/WO2026059894A1/en"
+    },
+    {
+      "number": "WO2026049784A1",
+      "status": "Application",
+      "date": "Mar 2026",
+      "title": "Native aspect ratio autoregressive image models",
+      "assignee": "Qualcomm Technologies, Inc.",
+      "url": "https://patents.google.com/patent/WO2026049784A1/en"
+    },
+    {
+      "number": "US20260051148A1",
+      "status": "Application",
+      "date": "Feb 2026",
+      "title": "Graph cuts for explainability and video object-centric representation learning",
+      "assignee": "Qualcomm Technologies, Inc.",
+      "url": "https://patents.google.com/patent/US20260051148A1/en"
+    },
+    {
+      "number": "US20240419756A1",
+      "status": "Application",
+      "date": "Dec 2024",
+      "title": "Neural partial differential equation solution refiner",
+      "assignee": "Microsoft Technology Licensing, LLC",
+      "url": "https://patents.google.com/patent/US20240419756A1/en"
+    },
+    {
+      "number": "US20240176994A1",
+      "status": "Application",
+      "date": "May 2024",
+      "title": "Efficient neural causal discovery",
+      "assignee": "Qualcomm Technologies, Inc.",
+      "url": "https://patents.google.com/patent/US20240176994A1/en"
+    },
+    {
+      "number": "WO2023146868A1",
+      "status": "Application",
+      "date": "Aug 2023",
+      "title": "Causal representation learning for instantaneous temporal effects",
+      "assignee": "Qualcomm Technologies, Inc.",
+      "url": "https://patents.google.com/patent/WO2023146868A1/en"
+    },
+    {
+      "number": "GB2606339A",
+      "status": "Application",
+      "date": "Nov 2022",
+      "title": "Motion prediction with ego motion compensation and consideration of occluded objects",
+      "assignee": "Mercedes-Benz Group AG",
+      "url": "https://patents.google.com/patent/GB2606339A/en"
+    }
+  ],
+  "news": [
+    {
+      "date": "Dec 2026",
+      "year": 2026,
+      "html": "Honored to receive the <a href=\"https://ellis.eu/news/the-ellis-phd-award-2026-recognizes-three-outstanding-dissertations-from-haifa-amsterdam-tuebingen\" target=\"_blank\" rel=\"noopener\">ELLIS PhD Award 2026</a> for my dissertation <a href=\"{{REL:publications}}#pub-lippe-2025-thesis\">Learning Causal Representations in Spatio-Temporal Systems</a>."
+    },
+    {
+      "date": "Dec 2026",
+      "year": 2026,
+      "html": "Invited to speak at the <a href=\"{{REL:talks}}#talk-fomo-2027\">ELLIS FoMo Winter School 2027</a> in Amsterdam (March 9–12, 2027)."
+    },
+    {
+      "date": "May 2026",
+      "year": 2026,
+      "html": "Promoted to Staff Research Scientist at Google DeepMind."
+    },
+    {
+      "date": "Feb 2026",
+      "year": 2026,
+      "html": "<a href=\"{{REL:models}}#rel-nano-banana-2\">Nano Banana 2</a> is out, with improved world knowledge and Pro performance at Flash speed."
+    },
+    {
+      "date": "Dec 2025",
+      "year": 2025,
+      "html": "Two papers at NeurIPS 2025: <a href=\"{{REL:publications}}#pub-beck-2025-tfla\">Tiled Flash Linear Attention</a> and <a href=\"{{REL:publications}}#pub-feng-2025-interactive\">Learning Interactive World Model for Object-Centric RL</a>."
+    },
+    {
+      "date": "Nov 2025",
+      "year": 2025,
+      "html": "We released <a href=\"{{REL:models}}#rel-nano-banana-pro\">Nano Banana Pro</a> with better text rendering, consistency, and world knowledge, right alongside <a href=\"{{REL:models}}#rel-gemini-3\">Gemini 3</a>."
+    },
+    {
+      "date": "Sep 2025",
+      "year": 2025,
+      "html": "Joined Naina Raisinghani on the <a href=\"{{REL:talks}}#talk-superhuman-nano-banana-2025\">Superhuman AI Podcast</a> to chat about Nano Banana and the future of AI images."
+    },
+    {
+      "date": "Aug 2025",
+      "year": 2025,
+      "html": "<a href=\"{{REL:models}}#rel-nano-banana\">Gemini 2.5 Flash Image, aka Nano Banana</a>, launched with a <a href=\"https://x.com/lmarena_ai/status/1960343469370884462\" target=\"_blank\" rel=\"noopener\">171 Elo lead on LMArena</a>."
+    },
+    {
+      "date": "Jul 2025",
+      "year": 2025,
+      "html": "Drove a research effort that brought <a href=\"{{REL:models}}#rel-imagen-4\">Imagen 4</a> (Ultra v2) back to <a href=\"https://x.com/lmarena_ai/status/1948792230355107913\" target=\"_blank\" rel=\"noopener\">tied #1 on LMArena</a>."
+    },
+    {
+      "date": "Jul 2025",
+      "year": 2025,
+      "html": "The <a href=\"{{REL:publications}}#pub-gemini-2025-25\">Gemini 2.5 technical report</a> is out, and <a href=\"{{REL:publications}}#pub-beck-2025-xlstm7b\">xLSTM 7B</a> was presented at ICML 2025."
+    },
+    {
+      "date": "May 2025",
+      "year": 2025,
+      "html": "Our paper <a href=\"{{REL:publications}}#pub-gkountouras-2024-language\">Language Agents Meet Causality</a> was presented at ICLR 2025."
+    },
+    {
+      "date": "Mar 2025",
+      "year": 2025,
+      "html": "We released <a href=\"{{REL:models}}#rel-gemini-2-0-native-image\">Gemini 2.0 Flash native image generation</a>."
+    },
+    {
+      "date": "Feb 2025",
+      "year": 2025,
+      "html": "Defended my PhD thesis <a href=\"{{REL:publications}}#pub-lippe-2025-thesis\">Learning Causal Representations in Spatio-Temporal Systems</a> <em>cum laude</em> at the University of Amsterdam."
+    },
+    {
+      "date": "Jan 2025",
+      "year": 2025,
+      "html": "Joined Google DeepMind as a Research Scientist in Mountain View, CA, working on next-generation Gemini models."
+    },
+    {
+      "date": "Nov 2024",
+      "year": 2024,
+      "html": "Serving as Workflow Chair for the <a href=\"https://auai.org/uai2025/organizing_committee\" target=\"_blank\" rel=\"noopener\">Uncertainty in AI (UAI) Conference 2025</a>."
+    },
+    {
+      "date": "Sep 2024",
+      "year": 2024,
+      "html": "Temporarily joined <a href=\"https://www.nx-ai.com/\" target=\"_blank\" rel=\"noopener\">NXAI</a> to work on scaling the xLSTM architecture to 7B parameters and beyond."
+    },
+    {
+      "date": "Apr 2024",
+      "year": 2024,
+      "html": "Invited as a lecturer for the <a href=\"https://sites.google.com/view/2024essir\" target=\"_blank\" rel=\"noopener\">ELLIS European Summer School on Information Retrieval (ESSIR 2024)</a>, lecturing on Transformers, LLMs, and scaling."
+    },
+    {
+      "date": "Mar 2024",
+      "year": 2024,
+      "html": "Co-organizing the CVPR 2024 Workshop on <a href=\"https://corrworkshop.github.io\" target=\"_blank\" rel=\"noopener\">Causal and Object-Centric Representations for Robotics</a>."
+    },
+    {
+      "date": "Mar 2024",
+      "year": 2024,
+      "html": "Released 10 new tutorial notebooks in our UvA-DL series on <a href=\"https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/scaling/JAX/overview.html\" target=\"_blank\" rel=\"noopener\">Training Models at Scale</a>, implementing data, pipeline, tensor, and 3D parallelism from scratch in JAX and Flax."
+    },
+    {
+      "date": "Feb 2024",
+      "year": 2024,
+      "html": "Our paper <a href=\"{{REL:publications}}#pub-papa-2024-how\">How to Train Neural Field Representations: A Comprehensive Study and Benchmark</a> was accepted at CVPR 2024."
+    },
+    {
+      "date": "Jan 2024",
+      "year": 2024,
+      "html": "Our paper <a href=\"{{REL:publications}}#pub-talon-2023-towards\">Towards the Reusability and Compositionality of Causal Representations</a> was accepted as an oral at CLeaR 2024."
+    },
+    {
+      "date": "Nov 2023",
+      "year": 2023,
+      "html": "Two papers accepted at the NeurIPS 2023 Workshop on Causal Representation Learning: <a href=\"{{REL:publications}}#pub-nalmpantis-2023-hierarchical\">Hierarchical Causal Representation Learning</a> and <a href=\"{{REL:publications}}#pub-talon-2023-towards\">Towards the Reusability and Compositionality of Causal Representations</a>."
+    },
+    {
+      "date": "Sep 2023",
+      "year": 2023,
+      "html": "Two papers accepted at NeurIPS 2023: <a href=\"{{REL:publications}}#pub-lippe-2023-pderefiner\">PDE-Refiner</a> (Spotlight) and <a href=\"{{REL:publications}}#pub-loewe-2023-rotating\">Rotating Features for Object Discovery</a> (Oral)."
+    },
+    {
+      "date": "Aug 2023",
+      "year": 2023,
+      "html": "Joined <a href=\"https://deepmind.google/\" target=\"_blank\" rel=\"noopener\">Google DeepMind</a> as a Student Researcher intern working on large-scale multimodal pretraining with Mostafa Dehghani."
+    },
+    {
+      "date": "Jul 2023",
+      "year": 2023,
+      "html": "Our workshop paper on <a href=\"{{REL:publications}}#pub-lippe-2023-pderefiner\">Modeling Accurate Long Rollouts with Temporal Neural PDE Solvers</a> was accepted as an oral at the <a href=\"https://frontiers4lcd.github.io\" target=\"_blank\" rel=\"noopener\">Frontiers4LCD workshop</a> at ICML 2023."
+    },
+    {
+      "date": "May 2023",
+      "year": 2023,
+      "html": "Our paper <a href=\"{{REL:publications}}#pub-lippe-2023-biscuit\">BISCUIT: Causal Representation Learning from Binary Interactions</a> was accepted to UAI 2023 as a Spotlight."
+    },
+    {
+      "date": "Mar 2023",
+      "year": 2023,
+      "html": "Started as a Research Intern in the <a href=\"https://www.microsoft.com/en-us/research/lab/ai-for-science/\" target=\"_blank\" rel=\"noopener\">AI4Science</a> team at Microsoft Research Amsterdam, working on neural surrogates for PDE solving."
+    },
+    {
+      "date": "Feb 2023",
+      "year": 2023,
+      "html": "Invited to the <a href=\"https://cemse.kaust.edu.sa/ai/aii-symp-2023\" target=\"_blank\" rel=\"noopener\">Rising Stars in AI Symposium</a> at KAUST to give a talk on <a href=\"{{REL:talks}}#talk-kaust-rising-stars-in-ai-causal-representation-learning\">Causal Representation Learning</a>."
+    },
+    {
+      "date": "Jan 2023",
+      "year": 2023,
+      "html": "Three papers accepted at ICLR 2023: <a href=\"{{REL:publications}}#pub-lippe-2022-icitris\">iCITRIS</a>, <a href=\"{{REL:publications}}#pub-pervez-2022-differentiable\">Differentiable Mathematical Programming for Object-Centric Learning</a>, and <a href=\"{{REL:publications}}#pub-pervez-2023-scalable\">Scalable Subset Sampling</a>."
+    },
+    {
+      "date": "Dec 2022",
+      "year": 2022,
+      "html": "Gave a talk on <a href=\"{{REL:talks}}#talk-gde-machine-learning-with-jax-and-flax\">Machine Learning with JAX and Flax</a> at the Google Developer Student Club, University of Augsburg."
+    },
+    {
+      "date": "Nov 2022",
+      "year": 2022,
+      "html": "Our paper <a href=\"{{REL:publications}}#pub-loewe-2022-complex\">Complex-Valued Autoencoders for Object Discovery</a> was accepted to TMLR."
+    },
+    {
+      "date": "Sep 2022",
+      "year": 2022,
+      "html": "Our paper <a href=\"{{REL:publications}}#pub-brehmer-2022-weakly\">Weakly Supervised Causal Representation Learning</a> was accepted to NeurIPS 2022."
+    },
+    {
+      "date": "Aug 2022",
+      "year": 2022,
+      "html": "Gave an invited talk on <a href=\"{{REL:talks}}#talk-uai-invited-talk-learning-causal-variables-from-temporal-sequences-with-interventions\">Learning Causal Variables from Temporal Sequences with Interventions</a> at the First Workshop on Causal Representation Learning at UAI 2022."
+    },
+    {
+      "date": "Aug 2022",
+      "year": 2022,
+      "html": "Joined the ML Google Developer Expert program for JAX and Flax, continuing to build deep learning tutorials on the <a href=\"https://uvadlc-notebooks.readthedocs.io/en/latest/\" target=\"_blank\" rel=\"noopener\">UvA-DL tutorial website</a>."
+    },
+    {
+      "date": "Jun 2022",
+      "year": 2022,
+      "html": "Translated our UvA Deep Learning Tutorials from PyTorch to <a href=\"{{REL:tutorials}}\">JAX with Flax</a>."
+    },
+    {
+      "date": "May 2022",
+      "year": 2022,
+      "html": "Our paper <a href=\"{{REL:publications}}#pub-lippe-2022-citris\">CITRIS: Causal Identifiability from Temporal Intervened Sequences</a> was accepted to ICML 2022 as a Spotlight."
+    },
+    {
+      "date": "Jan 2022",
+      "year": 2022,
+      "html": "Our paper <a href=\"{{REL:publications}}#pub-lippe-2021-enco\">Efficient Neural Causal Discovery without Acyclicity Constraints</a> was accepted to ICLR 2022."
+    },
+    {
+      "date": "Jul 2021",
+      "year": 2021,
+      "html": "Presented <a href=\"{{REL:publications}}#pub-lippe-2021-enco\">ENCO</a> as an oral at the <a href=\"https://sites.google.com/uw.edu/causaluai2021/program\" target=\"_blank\" rel=\"noopener\">8th Causal Inference Workshop at UAI</a>."
+    },
+    {
+      "date": "Jun 2021",
+      "year": 2021,
+      "html": "Accepted to the <a href=\"https://www.oxfordml.school\" target=\"_blank\" rel=\"noopener\">OxML</a> and CIFAR DLRL summer schools 2021."
+    },
+    {
+      "date": "Jan 2021",
+      "year": 2021,
+      "html": "Our paper <a href=\"{{REL:publications}}#pub-lippe-2021-categorical\">Categorical Normalizing Flows via Continuous Transformations</a> was accepted to ICLR 2021."
+    },
+    {
+      "date": "Dec 2020",
+      "year": 2020,
+      "html": "Reached 4th place in the NeurIPS 2020 Hateful Memes Challenge hosted by Facebook AI, summarized in <a href=\"{{REL:publications}}#pub-lippe-2020-multimodal\">our paper</a>."
+    },
+    {
+      "date": "Oct 2020",
+      "year": 2020,
+      "html": "Created the <a href=\"https://uvadlc-notebooks.readthedocs.io/en/latest/\" target=\"_blank\" rel=\"noopener\">UvA Deep Learning Tutorial notebooks</a> for the UvA MSc AI course, also integrated into PyTorch Lightning."
+    },
+    {
+      "date": "Sep 2020",
+      "year": 2020,
+      "html": "Started my PhD at the University of Amsterdam under the supervision of Efstratios Gavves and Taco Cohen."
+    }
+  ]
+}
