@@ -27,7 +27,12 @@
     "home_honors_count": 2,
     "counts_as_of": "Dec 2026",
     "cv_last_updated": "Sep 2025",
-    "cv_pdf": "/media/Resume_Lippe.pdf"
+    "cv_pdf": "/media/Resume_Lippe.pdf",
+    "statcounter": {
+      "enabled": true,
+      "project": 12891102,
+      "security": "c72a5676"
+    }
   },
   "profile": {
     "name": "Phillip Lippe",

@@ -1342,6 +1342,31 @@ def wrap_static_page(
         jsonld["worksFor"] = {"@type": "Organization", "name": prof["affiliation"], "url": prof["affiliation_url"]}
         jsonld["sameAs"] = [lk["url"] for lk in prof["links_primary"] if lk["url"].startswith("http")]
 
+    sc_cfg = cfg.get("statcounter") or {}
+    statcounter_html = ""
+    if sc_cfg.get("enabled") and sc_cfg.get("project") and sc_cfg.get("security"):
+        sc_proj = int(sc_cfg["project"])
+        sc_sec = esc(sc_cfg["security"])
+        statcounter_html = (
+            "<!-- Default Statcounter code for Personal Website\n"
+            "https://phlippe.github.io/ -->\n"
+            '<script type="text/javascript">\n'
+            f"var sc_project={sc_proj};\n"
+            "var sc_invisible=1;\n"
+            f'var sc_security="{sc_sec}";\n'
+            "</script>\n"
+            '<script type="text/javascript"\n'
+            'src="https://www.statcounter.com/counter/counter.js"\n'
+            "async></script>\n"
+            '<noscript><div class="statcounter"><a title="Web Analytics\n'
+            'Made Easy - Statcounter" href="https://statcounter.com/"\n'
+            'target="_blank"><img class="statcounter"\n'
+            f'src="https://c.statcounter.com/{sc_proj}/0/{sc_sec}/1/"\n'
+            'alt="Web Analytics Made Easy - Statcounter"\n'
+            'referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>\n'
+            "<!-- End of Statcounter Code -->\n"
+        )
+
     robots_meta = '<meta name="robots" content="noindex">' if is_404 else ""
     return (
         "<!doctype html>\n"
@@ -1378,6 +1403,7 @@ def wrap_static_page(
         f'{render_modals(icons)}\n'
         '<script src="/assets/site-data.js" defer></script>\n'
         '<script src="/assets/app.js" defer></script>\n'
+        f"{statcounter_html}"
         "</body>\n</html>\n"
     )
 
